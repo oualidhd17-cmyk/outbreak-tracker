@@ -3810,6 +3810,79 @@
     "views_hint": 0
   },
   {
+    "id": "8614c27e44b65b5544",
+    "slug": "gold",
+    "keyword": "gold",
+    "title": "gold trend tracker",
+    "description": "gold is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
+    "category": "public-health",
+    "geo": "GB",
+    "search_volume": "200+",
+    "traffic_label": "200+",
+    "published_at": "2026-11-30T12:30:00+00:00",
+    "updated_at": "2026-11-30T12:52:47+00:00",
+    "score": 200,
+    "source_url": "https://trends.google.com/trending/rss?geo=GB",
+    "sources": [
+      {
+        "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
+        "source": "The New York Times",
+        "published_at": "2026-11-29T10:00:49+00:00",
+        "summary": "Record Gold Prices Are Fueling Deadly Disease Outbreaks The New York Times"
+      },
+      {
+        "title": "Congo State Gold Trader Wants to Double Purchases Next Year",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1U4cFVEYzdvdjJLdC1JMUJ5MkdPdTEzckpVVkUyM29paTRTZTBIM05sLW5HWmJNVF9SZWRwd2ljZFRwbkl0eExLZzUzbFJkY1kxRVB5MkoySHhZeGxxX0xURzd1V1E5dG9qSmF6U0JrUmI5cE1PYXhtQjZFNHRxejlfOVpXcE1pSGFpdUlpZVpna1U5Z1UyeThRQXd1RzJxUVBTV2o2bVVxTXpHdTNB?oc=5",
+        "source": "Bloomberg.com",
+        "published_at": "2026-11-30T11:54:51+00:00",
+        "summary": "Congo State Gold Trader Wants to Double Purchases Next Year Bloomberg.com"
+      },
+      {
+        "title": "Phillies Could Take Flier on Former Gold Glover to Rescue Infield",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWFVRXFFRWZGeUo0ZWFIQlNLWFFoUnE2VUZOcHplV1NJT3dNdFhoWEtPcFIyZDNoRFZvaHJUSFd3NVRWT3R6R3ROSzlmUGhXVFVTdGFVQUtIaDJVVkpwWWFzdWVraG5ndjJha3JybWcybnBkX3pXT3VteVZhbEdwcXhaOXQwcUN3dlNheXRNLXg?oc=5",
+        "source": "Yahoo Sports",
+        "published_at": "2026-11-30T12:00:54+00:00",
+        "summary": "Phillies Could Take Flier on Former Gold Glover to Rescue Infield Yahoo Sports"
+      },
+      {
+        "title": "Gold poised for third monthly decline; US jobs data in focus",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+        "source": "Reuters",
+        "published_at": "2026-11-30T03:50:00+00:00",
+        "summary": "Gold poised for third monthly decline; US jobs data in focus Reuters Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data Bloomberg.com Gold Price Today on November 30, 2026 USA Today"
+      }
+    ],
+    "related_queries": [
+      "Gold poised for third monthly decline; US jobs data in focus",
+      "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm",
+      "Gold ticks up after hitting 15-month low; Fed outlook in focus"
+    ],
+    "map_focus": {
+      "label": "United States",
+      "lat": 37.0902,
+      "lng": -95.7129,
+      "zoom": 4
+    },
+    "seo": {
+      "title": "gold Live Trend Tracker | HantaUpdates",
+      "description": "gold is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without provi",
+      "canonical": "https://hantamap.online/trend/gold",
+      "keywords": [
+        "gold",
+        "gold tracker",
+        "gold updates",
+        "gold live updates",
+        "gold outbreak",
+        "gold symptoms",
+        "gold public health",
+        "gold source links"
+      ]
+    },
+    "first_seen_at": "2026-11-30T12:52:47+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "1c5272403712ef317b",
     "slug": "covid-2026",
     "keyword": "covid 2026",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-07-16T16:16:28+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "2735141c4445d22b15",
-    "slug": "ruby-princess",
-    "keyword": "ruby princess",
-    "title": "ruby princess trend tracker",
-    "description": "ruby princess is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: ABC7 Bay Area.",
-    "category": "public-health",
-    "geo": "AT",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-07-03T14:00:00+00:00",
-    "updated_at": "2026-07-03T16:24:34+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=AT",
-    "sources": [
-      {
-        "title": "Norovirus outbreak on Ruby Princess cruise ship affects over 120 passengers and crew; docked at SF's Pier 27 for cleaning",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMFdYemdYRmxFSkVVTlBMUWt3WkdSMFJSeHZUUkpmMmpOd0NRVjNXTXozU2FkLUpKc01zUzNaNWxhV1o5UWN4U2U1WU9YQTlCRk5QMWFrUzVCeHZXQ0FkdEcxU2ZZSkUwY0l2aFFEQTVFQ1NBZ0VmU3ZrMlB4aG1qSGZsVDY2TVp2NjlYUHdtZHJlMng3TlRHb1pMOWtrb2ZwaVRmci1RV09WWEVzRGE4S1JmdmM0VzUwMmRBanBrdkR5S0JrbGU5QURmUlhPTXhBbHfSAdcBQVVfeXFMUGxBc1VlSXdkb2ktbDhnVnptaVpXV0NfUWg2UzVkNWFSTUd0NU9OcTRhZ2Uwb1NqUGlHQ01lWUkwMmttQ3NYRWhoM3JyTFVKcDg4RUJVaktSclJ4Ykp1azFpaU9wLTFiOHdpSkI3TzIwRlM3NTZHd0hSTEJGOVZ3R01zdzRQeGJzSTVHbmpidjFkSW9hMV84Ykk5Z0wyWW43X3VXM05zUnhfTHU4ZVQyYmhzU2c0OEdMSXA5TXNRVmFPWGNlZkJYTDlYNVRYU3VLVV84d2RTUWM?oc=5",
-        "source": "ABC7 Bay Area",
-        "published_at": "2026-07-02T19:21:15+00:00",
-        "summary": "Norovirus outbreak on Ruby Princess cruise ship affects over 120 passengers and crew; docked at SF's Pier 27 for cleaning ABC7 Bay Area Ruby Princess cruise ship docked in SF hit by norovirus outbreak KRON4 More than 100 passengers on US cruise ship sick from suspected norovirus The Guardian Over 100 passengers fall ill with contagious virus on cruise to San Francisco SFGATE Norovirus outbreak sickens 125 aboard Princess cruise ship docked in San Francisco San Francisco Chronicle Norovirus outbreak on Princess cruise ship to Alaska, Canada sickens 125 passengers and crew CBS News More Than 100"
-      },
-      {
-        "title": "Ruby Princess norovirus outbreak",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZSXlIak1ONTRwaGpCQmFMTEs1aHQwMWpLOGZUeGxnTGVfMzRWcG5ybDFXcXd4M05pZFZreWNKMHZqUUp6RTZZZU05dlliQXFxN3NSV24yT290TWxJbVhNWXg4MUJmNWRmcWNEYmc2cTktbjZYcUFZWA?oc=5",
-        "source": "KGET.com",
-        "published_at": "2026-07-02T20:36:00+00:00",
-        "summary": "Ruby Princess norovirus outbreak KGET.com"
-      },
-      {
-        "title": "125 passengers and crew hit with highly contagious stomach virus on cruise from San Francisco - ABC News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREprUXlzMl9UcW0wRUk4RUdldEotejd4M21pVm1iZUN0REQxTHk1dXRvTy1iR3BFYkJQck4zcmlVN2NDWWpVSGNDS1dyMHd0THhpUS1ObzhHNmxLWWY0bllfcU9sbFU1d1hOOVgzTUwyRzZfY3k0azFIY1ZfTjlwR2c5ckpad0NWN0xBNzNYcDNCZml1em5QMGVtS0FmZHBJMlVQetIBqgFBVV95cUxOdG9uMzVnS0pIOGRZaFBEYkE3VGhNSTBpM2ZuTnFBT2hoS0FJWTVaY212dzdsYmFPLTV2RGJwdFdYWUVWTGtUV1RBZWZiUXR5UEIwdjlaQWpmZlBUQmZzYzVWVDJJMWJJYUtLRXdmSlhlYW81QU9VczRNWmVTOXNZeW5KSHlvWHc0ZURTN0lfczRJSy0xWm9Sc1RjU3V1RTd1UXRIZkJ6dko3Zw?oc=5",
-        "source": "Breaking News, Latest News and Videos",
-        "published_at": "2026-07-03T00:24:25+00:00",
-        "summary": "125 passengers and crew hit with highly contagious stomach virus on cruise from San Francisco ABC News - Breaking News, Latest News and Videos"
-      },
-      {
-        "title": "Outbreaks on Cruise Ships in VSP's Jurisdiction | Vessel Sanitation Program",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNHQxeGtLaEtqdGw5U01VSU03OXZ2OERrcGRMYjZyRy1sQ1R5Uy1QMXBxREw5Rmt3eTNwY2pVY2pWX2dSSzBFSzZ1ei0tNWNJZWFLS1VxNmtacWJVWUdiN1J6bXR4THlFTGl2aEFWby1oekZhMlhJcGNB?oc=5",
-        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-        "published_at": "2026-07-01T07:00:00+00:00",
-        "summary": "Outbreaks on Cruise Ships in VSP's Jurisdiction | Vessel Sanitation Program Centers for Disease Control and Prevention | CDC (.gov)"
-      }
-    ],
-    "related_queries": [
-      "Norovirus outbreak on Ruby Princess cruise ship affects over 120 passengers and crew; docked at SF's Pier 27 for cleaning",
-      "125 people fall sick in norovirus outbreak on Princess Cruises ship",
-      "Another Cruise Ship Virus Outbreak Infected More Than 100 Passengers"
-    ],
-    "map_focus": {
-      "label": "Canada",
-      "lat": 56.1304,
-      "lng": -106.3468,
-      "zoom": 4
-    },
-    "seo": {
-      "title": "ruby princess Live Trend Tracker | HantaUpdates",
-      "description": "ruby princess is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links with",
-      "canonical": "https://hantamap.online/trend/ruby-princess",
-      "keywords": [
-        "ruby princess",
-        "ruby princess tracker",
-        "ruby princess updates",
-        "ruby princess live updates",
-        "ruby princess outbreak",
-        "ruby princess symptoms",
-        "ruby princess public health",
-        "ruby princess source links"
-      ]
-    },
-    "first_seen_at": "2026-07-03T16:24:34+00:00",
     "views_hint": 0
   }
 ]
