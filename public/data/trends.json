@@ -1022,6 +1022,79 @@
     "views_hint": 0
   },
   {
+    "id": "1c77f3aafa9f096337",
+    "slug": "virus",
+    "keyword": "virus",
+    "title": "virus trend tracker",
+    "description": "virus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The Guardian.",
+    "category": "public-health",
+    "geo": "AT",
+    "search_volume": "1000+",
+    "traffic_label": "1000+",
+    "published_at": "2026-12-10T16:40:00+00:00",
+    "updated_at": "2026-12-10T17:41:16+00:00",
+    "score": 1000,
+    "source_url": "https://trends.google.com/trending/rss?geo=AT",
+    "sources": [
+      {
+        "title": "Bad cold, flu, Covid or mystery virus? Why are so many Britons getting sick?",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmRuYXVaanFYWVNxRVBsS05OOVJwaFBpc0sxQ0pKa0JpbkRpVHFGNFNDejR0VWdveVBWWjZSd0VyM284MVEwelN4MV9JdXJlZG5LMGRBeVNQamQ0ZTlJeHlGMlJiUE1Fcm1qeXVWV0JjaU9jWDlkZW1GR0JoMW9ObDZZTURHQW1aTjNOakROemNQdU9WaldYMWtwTWN5OG5SYzZxWTlpN2IxQVF3TmJ3U0YwTi0zM3MzSUJ0Ug?oc=5",
+        "source": "The Guardian",
+        "published_at": "2026-12-10T15:57:00+00:00",
+        "summary": "Bad cold, flu, Covid or mystery virus? Why are so many Britons getting sick? The Guardian Yes, everyone is sick. But the ‘mystery virus’ isn’t as scary as you think CNN Why it seems everyone’s sick with a mystery virus that isn’t covid or flu The Washington Post"
+      },
+      {
+        "title": "Authorities race to contain spread of Nipah virus in southern India",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
+        "source": "Reuters",
+        "published_at": "2026-12-09T15:26:09+00:00",
+        "summary": "Authorities race to contain spread of Nipah virus in southern India Reuters Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly? CNBC Nipah virus outbreak in India kills five, nearly 700 quarantined Al Jazeera"
+      },
+      {
+        "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oNy10c29IaUk3dk9hWU5EMjBJLVFBeDJsT0xtQ2ZxTGpOZWhJcUFNV2lXYktfLU5Hcy1kRmNuMkNRbk1zUDVZWExMUGZLeG9BOGtkRnZGU0FYZ2U4c2RCRTlhazJMUHB2Qmtn?oc=5",
+        "source": "Time Magazine",
+        "published_at": "2026-12-10T12:00:04+00:00",
+        "summary": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1? Time Magazine"
+      },
+      {
+        "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVEFkRW9OcklIVGFYS3ZEN2Z6bTZhRkxpOWdaaGstRkZ3YXA2eDl2UEVVRW1NRVgtR2JMbWd5eWpidFRLbVh5TnlGeV9rWEF4ZW1iNTBWM1h2Y001TlM3dlZtMDBsOFpHeGJ2UzFiMlBTekNjcXVjWEN2RUljNXRfWm9id3BmQzNjcTJENzZ2bXZGVWRiRER1dUYycnRFYWVtZGd3SnJSeVdPOWxYOE1sZDhPdXFXaWZw?oc=5",
+        "source": "Ars Technica",
+        "published_at": "2026-12-09T21:49:28+00:00",
+        "summary": "US babies may need extra measles shot as virus runs wild, pediatricians say Ars Technica"
+      }
+    ],
+    "related_queries": [
+      "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "Fruit bats suspected of contaminating toddy in Telangana Nipah outbreak",
+      "Taking proactive measures to prevent spread of Nipah virus: Karnataka Health Minister"
+    ],
+    "map_focus": {
+      "label": "Global",
+      "lat": 20.0,
+      "lng": 0.0,
+      "zoom": 2
+    },
+    "seo": {
+      "title": "virus Live Trend Tracker | HantaUpdates",
+      "description": "virus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without prov",
+      "canonical": "https://hantamap.online/trend/virus",
+      "keywords": [
+        "virus",
+        "virus tracker",
+        "virus updates",
+        "virus live updates",
+        "virus outbreak",
+        "virus symptoms",
+        "virus public health",
+        "virus source links"
+      ]
+    },
+    "first_seen_at": "2026-05-22T18:24:08+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "0b092d1b6ca80b765c",
     "slug": "cruiseschip",
     "keyword": "cruiseschip",
@@ -8293,79 +8366,6 @@
       ]
     },
     "first_seen_at": "2026-07-20T21:59:26+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "3c54886b0a3f8def2d",
-    "slug": "virus",
-    "keyword": "virus",
-    "title": "virus trend tracker",
-    "description": "virus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
-    "category": "public-health",
-    "geo": "MX",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-08-07T04:10:00+00:00",
-    "updated_at": "2026-08-07T04:52:24+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=MX",
-    "sources": [
-      {
-        "title": "This A.I. Just Created Viruses Not Found in Nature",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ib2lWUWFwQ2g0a1RMQ1VDNFI2TmFtaWdoUUZWcXVyZkJveXVrVDZ1ZzZOWS1PdFR3a0xReWxKT3QzMXFCT3FEOGZoNjdiR2RaTFlZNEpSR19SdVQ4UlB2ZUpPY1J2cUg0cmROZXFnSWJlREpXMks5Ni1YTQ?oc=5",
-        "source": "The New York Times",
-        "published_at": "2026-08-07T00:30:08+00:00",
-        "summary": "This A.I. Just Created Viruses Not Found in Nature The New York Times Artificial Intelligence used to design brand new viruses BBC AI used to create viruses not found in nature for first time Al Jazeera"
-      },
-      {
-        "title": "Ebola virus behind massive outbreak in DRC could be mutating, officials say",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WYmtqdWFvVXpFVUNjMDlpS1IxTXRTRms0Ym5wVW1RME5YbXZsVzdWQjdqQi02U0E5M3Z5Uy12MDAxdHMtekpJLUp0eTd0MWxsN0FTNEc4QXRpb3FQejhJei03V09xbzFjWjg1V1BTUFRoRVF2YmpMNzFB?oc=5",
-        "source": "The Guardian",
-        "published_at": "2026-08-06T19:42:00+00:00",
-        "summary": "Ebola virus behind massive outbreak in DRC could be mutating, officials say The Guardian"
-      },
-      {
-        "title": "Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5",
-        "source": "CIDRAP",
-        "published_at": "2026-08-06T19:45:52+00:00",
-        "summary": "Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID CIDRAP"
-      },
-      {
-        "title": "Virus reactivation in acute and long COVID-19",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yWXRPRXdJOFZfM0R6WlBUV3hGMFgyaV93OW16WWUtWjA1Q2hSQU5pR3JxaERXN191blQ2ZEdCQTNyMGpscV9hZ0tXbmFEVEZvcm5QdWJraDRNckd2cVZn?oc=5",
-        "source": "Nature",
-        "published_at": "2026-08-05T15:29:02+00:00",
-        "summary": "Virus reactivation in acute and long COVID-19 Nature"
-      }
-    ],
-    "related_queries": [
-      "Artificial Intelligence used to design brand new viruses",
-      "This A.I. Just Created Viruses Not Found in Nature",
-      "Breakthrough in Science: AI Generates First Complete, Viable Phage Genome Capable of Inhibiting Bacteria"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "virus Live Trend Tracker | HantaUpdates",
-      "description": "virus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without prov",
-      "canonical": "https://hantamap.online/trend/virus",
-      "keywords": [
-        "virus",
-        "virus tracker",
-        "virus updates",
-        "virus live updates",
-        "virus outbreak",
-        "virus symptoms",
-        "virus public health",
-        "virus source links"
-      ]
-    },
-    "first_seen_at": "2026-05-22T18:24:08+00:00",
     "views_hint": 0
   },
   {
