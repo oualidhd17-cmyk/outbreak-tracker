@@ -2357,6 +2357,79 @@
     "views_hint": 0
   },
   {
+    "id": "6b45bde8ada6b70469",
+    "slug": "cuba",
+    "keyword": "cuba",
+    "title": "cuba trend tracker",
+    "description": "cuba is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
+    "category": "public-health",
+    "geo": "DK",
+    "search_volume": "500+",
+    "traffic_label": "500+",
+    "published_at": "2026-12-17T02:30:00+00:00",
+    "updated_at": "2026-12-17T09:14:28+00:00",
+    "score": 500,
+    "source_url": "https://trends.google.com/trending/rss?geo=DK",
+    "sources": [
+      {
+        "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGtiU1hlU3RDSnZIc2lyRi1fa3gzVlR2MDNXVGVGV05Zd2hPcEQwMTBhNGgxM19rUC04Y2NueDhOc3hrWGI4V3J5ODMxeko2bVY3SWdMRjRmVDloSVFYWWJZNFlKbTdIQ0JZenlKcm5QUTk5TjVIVUxjTHI0SkNMY24taFJyQQ?oc=5",
+        "source": "The New York Times",
+        "published_at": "2026-12-16T10:07:06+00:00",
+        "summary": "The U.S. Takeover of Cuba’s Economy Has Already Begun The New York Times"
+      },
+      {
+        "title": "United States issues level 2 health alert for Cuba over chikungunya cases",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejFSaEs0OVM1OGNkZnlzNmRtazBaY2NMV19oY3lYeVJvM2hDYjRta0EzVmNrTTlHRTBpVHFJZmJaY0hkLTc3d19XSzRzQUU2R3E3LVJ4MXNfVHRoUHVkM2lEMk9aRVkwYmJ6YUtkTWw0NF8wdk0zSEgwX3VSREp3TUJueGpHOE80cXhjMS1LaDZwTUJVdEFlOUhraFRmbXpQUzRkbzdtUzQ3cjYyblE?oc=5",
+        "source": "Euronews.com",
+        "published_at": "2026-12-17T08:25:49+00:00",
+        "summary": "United States issues level 2 health alert for Cuba over chikungunya cases Euronews.com"
+      },
+      {
+        "title": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1heWVaRUNzQ09vWTBmS0owRWNjU3FuYTVnajFob1plbEg4Ync4VURZaW5sNkJmRVNIdG0wZ2hwWXl0cFhqX2xBOTBmRVU3YkRTNXNZV2Z4eEY0NWJtV0xGdlBCWFptUElNWEl4R1hkdndaNlBSSEZmVQ?oc=5",
+        "source": "CBS News",
+        "published_at": "2026-12-16T01:28:00+00:00",
+        "summary": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say CBS News U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba NBC News Jet from elite Army base lands in Guantánamo as Pentagon plans troop exercises in Cuba Miami Herald"
+      },
+      {
+        "title": "Cuba pardons 709 prisoners amid mounting US pressure",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZk5KY2FEODBTRTdCQTFFcUdVcnFpekdKcS1jTWt1VWNjdkNoOTZ4UG5JVzc4eGZpWEFOcHo4MDhrT1ZoNWZtLUVYSzNHaFlkTkdsRkRKSmVmRDN4QUxZeDdoTVRvOUFpNkhNX1BzTVd1TjFDcUluUjFLdk5yV0NKSUlBeV9JSjN3YjBFTk5wVnZXdmxkOFJnTXBBSlVjN1Y0dk9oVHN6SnluQlo2WVHSAcIBQVVfeXFMT1NiSmZIZHFwOXVjMWRkN3FLS2xSYzNLUWtjMFoyQWM3alJkMWJfWnQxRldyNUxMa29rbTJTUHNWMlpnd1JuQ3ZNLUYxY21MNWN2VDBsQnNYT2hMU0dob3RRLXR2ckowNHhhQXp1TjdQTzF4dTNScG1xWXppS0RTbEcwaG1DRl9YTFp2b2lqdmEyUXVjNUZaMGZOSFV0alZwVVZEVmRnOTVpTEZsZV9oSEVEelpHRVVCU2lJQlVTbmthamc?oc=5",
+        "source": "EL PAÍS English",
+        "published_at": "2026-12-16T10:12:56+00:00",
+        "summary": "Cuba pardons 709 prisoners amid mounting US pressure EL PAÍS English Cuba announces Presidential pardon for more than 700 prisoners for Christmas Vatican News Cuba says it is releasing more than 700 prisoners ahead of Christmas BBC"
+      }
+    ],
+    "related_queries": [
+      "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
+      "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+      "Pentagon declines to deny reports of troop buildup at Guantanamo Bay"
+    ],
+    "map_focus": {
+      "label": "United States",
+      "lat": 37.0902,
+      "lng": -95.7129,
+      "zoom": 4
+    },
+    "seo": {
+      "title": "cuba Live Trend Tracker | HantaUpdates",
+      "description": "cuba is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without provi",
+      "canonical": "https://hantamap.online/trend/cuba",
+      "keywords": [
+        "cuba",
+        "cuba tracker",
+        "cuba updates",
+        "cuba live updates",
+        "cuba outbreak",
+        "cuba symptoms",
+        "cuba public health",
+        "cuba source links"
+      ]
+    },
+    "first_seen_at": "2026-12-17T09:14:28+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "b40e5f853f7aaa6cbf",
     "slug": "vir-s",
     "keyword": "virüs",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-07-10T16:55:14+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "3437484e46780b858a",
-    "slug": "maladie-virus-ebola",
-    "keyword": "maladie à virus ebola",
-    "title": "maladie à virus ebola trend tracker",
-    "description": "maladie à virus ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: ReliefWeb.",
-    "category": "public-health",
-    "geo": "CA",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-07-19T18:50:00+00:00",
-    "updated_at": "2026-07-19T19:01:11+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=CA",
-    "sources": [
-      {
-        "title": "Rapport de Situation de la Maladie à Virus Ebola/16ème épidémie : SitRep MVE N° 41/MVE_16/2025",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRGJTTmRiM3pVcW9YZ3owYVdLV0JXeWtHMGhHenlCQjd1NUlkVW9VRWJpRUlDRWlkRnZxTkhxM0hPb3hPaHNSMTk1OGJUa2FJM3VnR2hSbjk4NlVPQVJpT2d6aktDLWVoM3VNLTBuUkduWHBDOGhiRERqSVQySFpHUU5NVjZhVkNORG1wdFNEQmJHOGl1N2FmVVowSUd2REdrN0FNOU0xSTYzdFRWbkNLeVFhMUowNjY3czUwc1JZUVBzamNDRFJYaDR2T3k2MzREUzVVaFZYMEJlczQ?oc=5",
-        "source": "ReliefWeb",
-        "published_at": "2025-10-28T07:00:00+00:00",
-        "summary": "Rapport de Situation de la Maladie à Virus Ebola/16ème épidémie : SitRep MVE N° 41/MVE_16/2025 ReliefWeb"
-      },
-      {
-        "title": "Plan de réponse a la maladie a virus Ebola (MVE) Zone de Santé de Bulape",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDJZc1luNHVZSjgtek1Nd0xlbEUwY2VhSTg1dnl3X0RXcHNSZVBhejRWbm1haUFzdmtjQTZydGdTdGlueHF1aDRyeWZ0LVBtaHBiREc0a05pUmpSMWN3bGpieEV5Mmo0UmpOTUQyZFNZZlRfLWtwcGRjUXd5TXY4SF9oWWR1QmRrd2RFV2x2ZmlpdWtEdHc0OFBSMUhIN21Kc0FvX21zUFJuYXlMNGRPQjFEakdLV1pTck1IX2Rn?oc=5",
-        "source": "ReliefWeb",
-        "published_at": "2025-09-05T07:00:00+00:00",
-        "summary": "Plan de réponse a la maladie a virus Ebola (MVE) Zone de Santé de Bulape ReliefWeb"
-      },
-      {
-        "title": "Ebola outbreak 2020 - Équateur Province, DRC",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONldsdmxqdGVpSEppajdocWJqVkF0RVVYVVpVcmduT2lyTjNvVnhoZGRIbmFHdGhVNVN1V2VzQUhQdnJSbHVLNFRZOXM3VTdQaUt6Vi01WnJDMnF1MXR2NjBNUjZMUWtxZHBUZWZWNTBVa21xTl9teVlQSjVydHhYQmQ5cXpfaWFEQlNCQy1YNkdpRURJRW9NaEplRzRZSTRSeE9uOXF4RVlKQlhBcWJSdlVzZUd0TjFOZHFqM0plOElIQXc?oc=5",
-        "source": "World Health Organization (WHO)",
-        "published_at": "2021-04-15T20:55:24+00:00",
-        "summary": "Ebola outbreak 2020 - Équateur Province, DRC World Health Organization (WHO)"
-      },
-      {
-        "title": "West Africa: Ebola Virus Disease (EVD) Outbreak (as of 23 November 2014) [EN/FR]",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGc1M2kzTDJfMmFRUjhDUHAwM2VNbVZWTlFjOGNadkFwZ19hM2FjY0txQnFHQW5hWFdfVVczVERTbGpiNzRuOEJTQkNwcGxCeWJyaW1OckM5SkYwSV9HU2FEeEJENDZDeEZ4SFVmdkdrWTdCZHJfZHNKQUVXc1lxMkVSZV9Ya2I1VUFhZzVFN2NfMGdGbkJtNkFoT3J6WnotTUZ6d3J1V2pGRk5MV1JTdW1kVkI?oc=5",
-        "source": "OCHA",
-        "published_at": "2014-11-26T08:00:00+00:00",
-        "summary": "West Africa: Ebola Virus Disease (EVD) Outbreak (as of 23 November 2014) [EN/FR] OCHA"
-      }
-    ],
-    "related_queries": [
-      "Épidémie d’Ebola | Ottawa interdit l’entrée aux ressortissants étrangers en provenance de la RDC",
-      "Nouvelles mesures frontalières temporaires en réponse à l’éclosion de la maladie Ebola",
-      "Ebola : Ottawa ressere ses frontières"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "maladie à virus ebola Live Trend Tracker | HantaUpdates",
-      "description": "maladie à virus ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source li",
-      "canonical": "https://hantamap.online/trend/maladie-virus-ebola",
-      "keywords": [
-        "maladie à virus ebola",
-        "maladie à virus ebola tracker",
-        "maladie à virus ebola updates",
-        "maladie à virus ebola live updates",
-        "maladie à virus ebola outbreak",
-        "maladie à virus ebola symptoms",
-        "maladie à virus ebola public health",
-        "maladie à virus ebola source links"
-      ]
-    },
-    "first_seen_at": "2026-06-13T16:12:30+00:00",
     "views_hint": 0
   }
 ]
