@@ -2357,6 +2357,79 @@
     "views_hint": 0
   },
   {
+    "id": "72d00edb7495d5f73c",
+    "slug": "mers-coronavirus",
+    "keyword": "mers coronavirus",
+    "title": "mers coronavirus trend tracker",
+    "description": "mers coronavirus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Business Standard.",
+    "category": "public-health",
+    "geo": "DE",
+    "search_volume": "500+",
+    "traffic_label": "500+",
+    "published_at": "2026-12-21T02:20:00+00:00",
+    "updated_at": "2026-12-21T03:47:48+00:00",
+    "score": 500,
+    "source_url": "https://trends.google.com/trending/rss?geo=DE",
+    "sources": [
+      {
+        "title": "China reports three Mers coronavirus cases; source of infection unknown",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWTA5WllVRHU2U3hxLW5jQU1mVlFCM29VRXdTdjhacnhWbElLdnRYWEpFb1FOSG9CZGRhUTJrbEFRNUZnbV8zb3RlWXh2czVSTmVud1hUZVMyVGV1eTFrV0M4LVFvaEU0OFcwZjF2aS1pTUNjVVRRUURjaFU3NG9GRzZnb1VrVy0zVjZKRC10czRDajVzd2YyWGF4M0xoOVBjZDBVZGFFWWtxS1QtYS1Ya1dGc2xqejRidjZJYnRrXzh0YWlETU1RUV9rZ0w3RTNZ0gHWAUFVX3lxTE16Q1N0SWxrSlF3bkNXaVcwamxybHJ4cV80akRNcHN0QmNPNlpXQUlqM0NZNEdCYVFkRDBtUWVLblFzSXFQekNQRFQwVVhxak1uQUg3WFB1dzhGZUxGSkZheFZNMW1zbTBzSGFHQl9DZ0RDXzVhQThuS25KTUhDbUZoWTdTUHhhNmVUVm9KWjVLZ3dQVU1qNG9reXg3c3h3VVNHeUxyV1NKT2dlN1lIUE9uYng2Q3JjVnJ1RThfTEFXYjdSWEo0VWw2RGlWdjBjQ1FNaUFxWGc?oc=5",
+        "source": "Business Standard",
+        "published_at": "2026-12-21T02:57:21+00:00",
+        "summary": "China reports three Mers coronavirus cases; source of infection unknown Business Standard"
+      },
+      {
+        "title": "China Reports First MERS Cases Since 2015, One Dead as Mystery Deepens",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUhIeTZyTVp4QnpCWnRaWF9lNDFhMjVFRlIzR2JuNVpvUEVpT2pHYjREVnRNZVlVR3lRQmRVV0dlTXhyVkxzQWF1Ml9jQ09hM0JIRHVLQ3pTdTNDZUNzQXcxaDQ2M1hWeWp3aHJoeFhUQ0V3UzR1dHptQzIxS0pHcjcyeXo3SlczcWUxMGNUV203cnZBMm90dnpQNU1FbjhQMTFFcHhn?oc=5",
+        "source": "Newsweek",
+        "published_at": "2026-12-20T20:35:00+00:00",
+        "summary": "China Reports First MERS Cases Since 2015, One Dead as Mystery Deepens Newsweek"
+      },
+      {
+        "title": "China Reports Three Confirmed MERS Coronavirus Cases, Including One Fatality; WHO Monitoring Situation",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQzdja3luMGI2eVZEbGxJT09EcEp4dUY1VS1sS3dtR0FNQkI0d3h2UGxIaHBHa2E0RXAxLUw2NFRKUHpzY0cycS1jSjJ5Z192WDlmVDJjS0JJRnpDSXlLUThLRkpXcG1yenZxSzdJVTA1WFB6c1oyZGVyZklDQmFXc0xNeksxdVJwWm93WG1sZ3RIMk44LWJMdjc2VzN3YkxqSHN0UWxTQ2dzMFltWGx2NnJ5amo3NnJLbkVFcEJOVExRVDZoc1VCQktuZEU?oc=5",
+        "source": "IBG News",
+        "published_at": "2026-12-20T17:30:59+00:00",
+        "summary": "China Reports Three Confirmed MERS Coronavirus Cases, Including One Fatality; WHO Monitoring Situation IBG News"
+      },
+      {
+        "title": "China reports 3 MERS cases: What is this coronavirus disease with ‘pandemic potential’? Symptoms, vaccines & more — FAQs",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRjFvZEVPUENCd3pZbGR1MlpONk5QN2I2WFhVbUszZVZOb1Vud01XX3dJc1hnZjU2VTVZUXV4UmMtWjA5VU5uTF9IMm4wWk5wUm9XVnotd1ZLR1l4Zk1fbnlrTjJpZk9aSGJ3OElKaTlYSnBHLXVZS2lSWnctY3VrVjJIZDl6cnJtckR4bVhmMi1PODR1SzBIU0Nhb2M0ekJDVWowRjFsSkJtdkJoWEw3dl9DbFlCLUxPUndpZDdveldFZHJ0Ylh2Y09CNHFRX01TeTZYVUM5RUQybzZ1a2plT3hvejB0TEFad0ZUdzhPMTZEbFlZcS1UeTNB0gH_AUFVX3lxTE11bzY0WjB1X3ZqRWx2M0ZWODJqV1lCR3pHTktLWU1iWXk4UmtKbHFPb0pjNldfek9CVlE3ZXJuVkRKMk5zT0I4LWxPRTBZZmw4WElqdzd0ZHdKTlpXaVJIN2pVQlItdjY0aXhJMmViU25CUzBYOV9uTE1zREo0OW9MVTlCWUhWZHlNSE0xazJSVDRrOHFUZHZjRlVPQXFzNjl4WGYtMGdlOVo2S3BJRzNBMjhxUGs2SlR0TnAyNk1BeTRZS0hsc0Vzenc4d3c2NjM0cnJwVnNCeFNTV2pNRVdubEc5eEtueS02RHQ4QjRhX1NTV2NfUkZRMzhMNnJCTQ?oc=5",
+        "source": "Livemint",
+        "published_at": "2026-12-19T09:06:28+00:00",
+        "summary": "China reports 3 MERS cases: What is this coronavirus disease with ‘pandemic potential’? Symptoms, vaccines & more — FAQs Livemint"
+      }
+    ],
+    "related_queries": [
+      "China confirms first MERS cases since 2015, with one death",
+      "China Reports First MERS Cases Since 2015, One Dead as Mystery Deepens",
+      "New deadly virus warning as 1-in-3 kill rate leaves one dead and two hospitalised"
+    ],
+    "map_focus": {
+      "label": "Global",
+      "lat": 20.0,
+      "lng": 0.0,
+      "zoom": 2
+    },
+    "seo": {
+      "title": "mers coronavirus Live Trend Tracker | HantaUpdates",
+      "description": "mers coronavirus is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links w",
+      "canonical": "https://hantamap.online/trend/mers-coronavirus",
+      "keywords": [
+        "mers coronavirus",
+        "mers coronavirus tracker",
+        "mers coronavirus updates",
+        "mers coronavirus live updates",
+        "mers coronavirus outbreak",
+        "mers coronavirus symptoms",
+        "mers coronavirus public health",
+        "mers coronavirus source links"
+      ]
+    },
+    "first_seen_at": "2026-12-21T03:47:48+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "6b45bde8ada6b70469",
     "slug": "cuba",
     "keyword": "cuba",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-08-02T02:25:30+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "d49ef0d4620bfa3be1",
-    "slug": "salmonella",
-    "keyword": "salmonella",
-    "title": "salmonella trend tracker",
-    "description": "salmonella is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The Washington Post.",
-    "category": "public-health",
-    "geo": "CA",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-07-26T21:10:00+00:00",
-    "updated_at": "2026-07-26T21:56:13+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=CA",
-    "sources": [
-      {
-        "title": "1.5M cartons of eggs recalled in six states for possible salmonella contamination",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3BNLXpCSjdJRjFnVGlMV1VldnZzbHpIaE4zcGhRVTZiSnlOSS1xX0tyeVA1TTZVaWg2OVk4Zl9PSjUydVVqUG9rd1gxdVBRb28xei11eHF0SGhraDVXQURxYnRMZHUwSEJLeWZRRGVsd1h6akJCTHloUm1MS2U5bGxlcUtjNHJUcFhUX0UyRzZfV2ZYZGs5WnpHNjRCbmljN2RiUWUxcG1iQy1UUWwxZS1SVjREMmM?oc=5",
-        "source": "The Washington Post",
-        "published_at": "2026-07-24T21:56:10+00:00",
-        "summary": "1.5M cartons of eggs recalled in six states for possible salmonella contamination The Washington Post Nearly 20 Million Eggs Recalled Due to Salmonella Risk TODAY.com Where People Got Sick: Salmonella Outbreak, July 2026 Centers for Disease Control and Prevention | CDC (.gov) 1.6 Million Egg Cartons Are Recalled Over Salmonella Risk The New York Times Nearly 100 people sickened in salmonella outbreak linked in part to recalled eggs produced in Texas: FDA ABC7 Bay Area 1.6 million cartons of eggs recalled at Kroger and other stores over salmonella risk, FDA says CBS News Millions of eggs recall"
-      },
-      {
-        "title": "Millions of eggs recalled over salmonella fears",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1pCYzJ5R2RJUG14U0dUXzQyZE9sWGVkM2RZeTNkVFRiUzNvbnVxbjFqUzdDX1lSQUtBVGsyVHVBdzREblhvTFRmZnU5eU9yeWJWMk1EZjR1SFVLVGo0Zjl2Ry05WjBPeTRaMndueWVKMlBDSTlmWld2X3hpUE9kYzRJUDRYdVdpY2tycktiakVZY0VyMllyUlNlYk45VzQ?oc=5",
-        "source": "Detroit Free Press",
-        "published_at": "2026-07-26T15:45:00+00:00",
-        "summary": "Millions of eggs recalled over salmonella fears Detroit Free Press"
-      },
-      {
-        "title": "Salmonella Outbreak Linked to Shell Eggs",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mMlhwNDhqS0NpRnFmMW1uQmpObXhwaDJXcFhvVEgyVU10WTNoVE5zTmZsM05SaV9aVFhPRTZyWjFiZTdaMDlWcm9qN2VpdnFHVkt0eU5EeU1CQTNZMi1OWlRya0VubmZweUFGV09sV2RCTHBNTXFr?oc=5",
-        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-        "published_at": "2026-07-24T23:14:57+00:00",
-        "summary": "Salmonella Outbreak Linked to Shell Eggs Centers for Disease Control and Prevention | CDC (.gov)"
-      },
-      {
-        "title": "Salmonella outbreak tied to eggs has sickened 98 people in 17 states since November, FDA says",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkxLUFhCUFhIcDhtQnZ6SDNOdThZVHdtSEE2WWRwaU5QdlpQdVJtSXVoUzJ6alFiUC1lRFF5SFNrQTVnU2YwTG1KdzhDMW1UYVpZNGQxVjhXYS1BRDVfTmVfZGhXZEhuM0NBSmJ1VTJCY2VzV0FOUEQ2ZEJuQ1hwUnl3dWdBSEIxcVNsU2lobjdYUy1sR0ZrbGdaOFhDVktQTkRzUDRrcFRBemQyaFNSZm1MVVFQMXM5MFhaZFUxNEJmSzNWdkhB?oc=5",
-        "source": "PBS",
-        "published_at": "2026-07-24T23:25:12+00:00",
-        "summary": "Salmonella outbreak tied to eggs has sickened 98 people in 17 states since November, FDA says PBS"
-      }
-    ],
-    "related_queries": [
-      "Salmonella Outbreak Linked to Shell Eggs",
-      "1.6 Million Egg Cartons Are Recalled Over Salmonella Risk",
-      "Poultry firm recalls nearly 1.6 million dozen eggs over potential salmonella, U.S. FDA says"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "salmonella Live Trend Tracker | HantaUpdates",
-      "description": "salmonella is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without",
-      "canonical": "https://hantamap.online/trend/salmonella",
-      "keywords": [
-        "salmonella",
-        "salmonella tracker",
-        "salmonella updates",
-        "salmonella live updates",
-        "salmonella outbreak",
-        "salmonella symptoms",
-        "salmonella public health",
-        "salmonella source links"
-      ]
-    },
-    "first_seen_at": "2026-07-10T16:55:14+00:00",
     "views_hint": 0
   }
 ]
