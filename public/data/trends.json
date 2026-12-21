@@ -2357,6 +2357,152 @@
     "views_hint": 0
   },
   {
+    "id": "4920642712e3b97386",
+    "slug": "mers",
+    "keyword": "mers",
+    "title": "mers trend tracker",
+    "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
+    "category": "public-health",
+    "geo": "NG",
+    "search_volume": "500+",
+    "traffic_label": "500+",
+    "published_at": "2026-12-21T11:20:00+00:00",
+    "updated_at": "2026-12-21T14:08:00+00:00",
+    "score": 500,
+    "source_url": "https://trends.google.com/trending/rss?geo=NG",
+    "sources": [
+      {
+        "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVUxOWlndW1Rb3pNOUYzWkUyMUJLQm1QamVMaEpDVlBqcDdud1N3TXdMTnIzQ18xRDl0ZzlmVDdfRWVFbFV1TDZDSFFDMWUtYXNGQzdfTFkwc2hpY2hONHRiWF9OTEJuak5PcmphVXBhblp6cUNIeFZCMXYyRUtyUzJGZ0NxdDBp?oc=5",
+        "source": "The New York Times",
+        "published_at": "2026-12-21T09:46:24+00:00",
+        "summary": "China Confirms 3 MERS Cases, Its First in More than a Decade The New York Times China confirms first MERS cases since 2015, with one death CNN China confirms first Mers virus cases since 2015, including one death The Guardian WHO Probes Unexplained Spread of Deadly MERS Virus in China Bloomberg.com China confirms three MERS cases to WHO Al Jazeera Health officials race for answers over fatal camel virus outbreak in China The Telegraph What is MERS? China reports first cases of the virus since 2015 Euronews.com China Confirms First MERS Cases Since 2015, One Dead as Mystery Deepens Newsweek MER"
+      },
+      {
+        "title": "What is known about MERS, the deadly virus that has resurfaced in China? | Severe illness can cause organ failure | Inshorts",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZHeVNDcHc1UWtUT3JBbnhYeURmM0Zacm1sRnpqdFNFNVBjMlBId3dUa2cwc202X1l5TXJ5ZUM0RE54Z1U5YlJLaldIUGJNOFRjUHpNdXZhZEFQcFFlaXNVbnU0Z2tjVXd1NlZuUXZIdkVTU3lwRmxSWFdNanJhSElvcUhFWllEclU5SkxFalBZZDhHSVd5ZzAwMXBKX1RDUFRxSTVhX1pOR0dQUnY3eFpWLXhJZ9IBuwFBVV95cUxOYXNpUkhxTTdKcDdvelM3UVpsSVNmY1JkMDc0Q1F6VDYzRVVTWVBMaVdqUXhyS3NWS3g0d0pSbE1jZ1hGX1J0WUVqZi1NS0tMQ05QOHJSX3JzMldteUQtOF9JNEgwTTVSTnVLbUVOcUhGQnZJY2pNRE5Md04wcnQxUmNoN0NYZTVmYUF6V1dsVVhMcGNhd29YQnQ5TUo5WXVkeXpKcUphRUNJMVI0c1pSUVVLaDQ5QnNRX0pj?oc=5",
+        "source": "Inshorts",
+        "published_at": "2026-12-20T02:32:26+00:00",
+        "summary": "What is known about MERS, the deadly virus that has resurfaced in China? | Severe illness can cause organ failure | Inshorts Inshorts"
+      },
+      {
+        "title": "China reports 3 Middle East respiratory syndrome (MERS) cases",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1ZIZm9NcE05OEprM1dtUWExMlRyQm9tZWtqTWhBYTJGaWx6am8yWHFkZUc1UV9DWFRHS0FpWXdVdGpLY0NnbGhnTmQ3VXBWdkxiRGZyU0J6RXhCUUYxZnNYY2FjODA1cFFtWVAwWGF1OExxbDNKWmJRZDhTekdTeXBURE5pVkE?oc=5",
+        "source": "Outbreak News Today",
+        "published_at": "2026-12-21T01:39:54+00:00",
+        "summary": "China reports 3 Middle East respiratory syndrome (MERS) cases Outbreak News Today"
+      },
+      {
+        "title": "EXPLAINER – What is MERS, the deadly virus detected again in China?",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEMyUjFHQjBxTm16dV9OYUNIX3FjNDhMbFBSaVNVeTYtb2pEYURfOUhTUTNUd0RvQ2w5TEJnUzUxaVFla2pKTlhRNE83X2FlWV9rRjNWU0cxcHNNLXpJX1hOeE4tSkdLcl9JV3YtSklXTW9FcTZhS0lnVnBGTlFLRDR3ckVDZzloREdnQ3VCd2lVano2RWRHaFpIdWx3MVRUNjROb1RLdE0?oc=5",
+        "source": "Anadolu Ajansı",
+        "published_at": "2026-12-21T11:24:57+00:00",
+        "summary": "EXPLAINER – What is MERS, the deadly virus detected again in China? Anadolu Ajansı"
+      }
+    ],
+    "related_queries": [
+      "China confirms three MERS cases to WHO",
+      "China confirms first Mers virus cases since 2015, including one death",
+      "China confirms first MERS cases since 2015, with one death"
+    ],
+    "map_focus": {
+      "label": "Global",
+      "lat": 20.0,
+      "lng": 0.0,
+      "zoom": 2
+    },
+    "seo": {
+      "title": "mers Live Trend Tracker | HantaUpdates",
+      "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without provi",
+      "canonical": "https://hantamap.online/trend/mers",
+      "keywords": [
+        "mers",
+        "mers tracker",
+        "mers updates",
+        "mers live updates",
+        "mers outbreak",
+        "mers symptoms",
+        "mers public health",
+        "mers source links"
+      ]
+    },
+    "first_seen_at": "2026-12-21T14:08:00+00:00",
+    "views_hint": 0
+  },
+  {
+    "id": "a0ed96e5789676de05",
+    "slug": "mers-china",
+    "keyword": "mers china",
+    "title": "mers china trend tracker",
+    "description": "mers china is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
+    "category": "public-health",
+    "geo": "MX",
+    "search_volume": "500+",
+    "traffic_label": "500+",
+    "published_at": "2026-12-21T12:30:00+00:00",
+    "updated_at": "2026-12-21T14:06:38+00:00",
+    "score": 500,
+    "source_url": "https://trends.google.com/trending/rss?geo=MX",
+    "sources": [
+      {
+        "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVUxOWlndW1Rb3pNOUYzWkUyMUJLQm1QamVMaEpDVlBqcDdud1N3TXdMTnIzQ18xRDl0ZzlmVDdfRWVFbFV1TDZDSFFDMWUtYXNGQzdfTFkwc2hpY2hONHRiWF9OTEJuak5PcmphVXBhblp6cUNIeFZCMXYyRUtyUzJGZ0NxdDBp?oc=5",
+        "source": "The New York Times",
+        "published_at": "2026-12-21T09:46:24+00:00",
+        "summary": "China Confirms 3 MERS Cases, Its First in More than a Decade The New York Times China confirms first Mers virus cases since 2015, including one death The Guardian WHO Probes Unexplained Spread of Deadly MERS Virus in China Bloomberg.com China confirms first MERS cases since 2015, with one death CNN China confirms three MERS cases to WHO Al Jazeera What is MERS? China reports first cases of the virus since 2015 Euronews.com Health officials race for answers over fatal camel virus outbreak in China The Telegraph Thailand assesses MERS risk as China reports three cases and one death Nation Thaila"
+      },
+      {
+        "title": "China reports first MERS cases since 2015, with one death",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUkhUZ1JqcmdkTTNtUkhpSkNybmtEYUVrN2ZiZmVZeGJuSWlTWUhPanJ4bmp3U0Mwa285Y3NqdXdTWms1cHM5ejNvSjNIWEIwZlFyeEhEUkJreldZZzkzMGZ2NzlLX3VHV1l6Sk9sc3NaOXFBVjRaMzRGNUMxMzZkN2UzenRNbzNZMXNsOHdYVkVPVG05UWVCMEMtVnlIN1ZQRVE?oc=5",
+        "source": "The Straits Times",
+        "published_at": "2026-12-18T12:06:00+00:00",
+        "summary": "China reports first MERS cases since 2015, with one death The Straits Times"
+      },
+      {
+        "title": "WHO DON: Middle East respiratory syndrome (MERS) - China",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0Z1OVpYN2tyRExKdDl6NVZDNnNkYkZMMlZIZV9QX0ZkRXBLR01FZkxIeGlCc0ZWRHFwX0RDcHQ2OWlMMy1Dd295dEZHZDQ2VWhSM0V1Mm1BN2VzanZsLVhaRUNQREtmNUxGYjQ2RDhySWw3Z0Y3cFgyVjBsbERRNQ?oc=5",
+        "source": "Avian Flu Diary",
+        "published_at": "2026-12-20T18:59:00+00:00",
+        "summary": "WHO DON: Middle East respiratory syndrome (MERS) - China Avian Flu Diary"
+      },
+      {
+        "title": "China reports first MERS cases since 2015, one patient dies in Xinjiang",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdmtCTnFJU0pEVFlXbUc2ZFg1NEg0djlldF9mdFNwQjlnOWRRM0h2ZDFGaTR6Y2FJOXdHRU1penNQZE9kVFRucmZsRGJPM2ViVTR5dWJBTHBQOTBWOEY1X0M3bmRmTXp0MngxTnFzODF6S1ZBTHNQdnNiZU1pVE9aQ0VfYnBoclpoZFNpbjlQd3dDWmFORWhrN1VFVEdiSUcwOC1JNW1LOUhXand5ZTJYYzFn0gG3AUFVX3lxTE5VQ3RSRWlScThwTWNEQ2hXX0s3aXJHZk10cThsZmczMHR6VzhXaEpubXIzS0xTSm1Bd3RPaWM5SDFYbjdFZkdYNVg3UV8wX3Rjd056eUx4TUUteWFnVjJjVVhKSEtfTlQ4cm5oXzFfSmlyQkVIQXVUMUpHNlcwcXVyZkdPVWlWQVR6SnFtZURpd1dNSlExQWhNUE5lUWJjLXN6alFsS09BbVJZVGU1NHhxdkE2Q3ZZaw?oc=5",
+        "source": "Free Press Kashmir",
+        "published_at": "2026-12-21T07:39:31+00:00",
+        "summary": "China reports first MERS cases since 2015, one patient dies in Xinjiang Free Press Kashmir"
+      }
+    ],
+    "related_queries": [
+      "China confirms first Mers virus cases since 2015, including one death",
+      "37% fatality and no vaccine: What makes Mers so dangerous; one death reported in China",
+      "WHO Probes Unexplained Spread of Deadly MERS Virus in China"
+    ],
+    "map_focus": {
+      "label": "Global",
+      "lat": 20.0,
+      "lng": 0.0,
+      "zoom": 2
+    },
+    "seo": {
+      "title": "mers china Live Trend Tracker | HantaUpdates",
+      "description": "mers china is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without",
+      "canonical": "https://hantamap.online/trend/mers-china",
+      "keywords": [
+        "mers china",
+        "mers china tracker",
+        "mers china updates",
+        "mers china live updates",
+        "mers china outbreak",
+        "mers china symptoms",
+        "mers china public health",
+        "mers china source links"
+      ]
+    },
+    "first_seen_at": "2026-12-21T14:06:38+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "72d00edb7495d5f73c",
     "slug": "mers-coronavirus",
     "keyword": "mers coronavirus",
@@ -2858,79 +3004,6 @@
       ]
     },
     "first_seen_at": "2026-06-25T11:38:56+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "98a55da644f76a21f1",
-    "slug": "ebola",
-    "keyword": "ebola",
-    "title": "ebola trend tracker",
-    "description": "ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Reuters.",
-    "category": "public-health",
-    "geo": "NL",
-    "search_volume": "500+",
-    "traffic_label": "500+",
-    "published_at": "2026-09-26T20:00:00+00:00",
-    "updated_at": "2026-09-26T20:37:04+00:00",
-    "score": 500,
-    "source_url": "https://trends.google.com/trending/rss?geo=NL",
-    "sources": [
-      {
-        "title": "WHO says Congo Ebola outbreak spreads to two new health zones",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWRrVWMzX3I0aFlwNVc2Zy1fY2N0VXk0akJHMXRDQjJfOGptb29EcVJJT1l3b1NOM0ZiZUVSZGdUMG56LXJzdmNuc2FNS05VdzZZRjVHaGZwNlViaVY4RmJpeEl2NmUtVFVYV09ZN0U1V3VaQm5WVDhpWGF3Mm5xVXkweFF5QUduZHQtOU9IMzRSRktDVXVqQkxMM2ZqVks0MnhweHNlQXhrV24wMzJadXBuRzd4c1oyZmd1M0lZbnBXVlJaVFJNZ2JB?oc=5",
-        "source": "Reuters",
-        "published_at": "2026-09-25T19:14:13+00:00",
-        "summary": "WHO says Congo Ebola outbreak spreads to two new health zones Reuters Moving target: How mistrust is fueling a deadly Ebola hotspot in east Congo Reuters Congo faces health worker shortage as Ebola remains out of control, WHO says PBS DR Congo’s Ebola outbreak spreads to two new health zones, WHO says aljazeera.com DR Congo: Young doctor dies of Ebola as cases surge beyond epicentre africanews.com DR Congo Ebola outbreak toll exceeds 3,700 deaths UN News Congo Ebola contact tracing falls far short as outbreak spreads, Africa CDC chief says Reuters DR Congo short of health workers as it battles"
-      },
-      {
-        "title": "U.S. pledges an additional $267 million to contain fast-spreading Ebola",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRG1RcEFIRGNOemN3eVQwTmVlRUpiV2RkcE9tcnR1RGJUa0w5ZldRNnNUbFl5Q1lES3JzRmx6dTVZNWkxY1JGTVVybktTMmVKdVJ0bjJFdE1YUkhUbWY2bUlVSjdlR2prZ0c1OXFPSld2eEZ3TXlSZ25NTC1UTFFrTUNGeElXOXcwMzRuMUxFdmgzZUF6MFJBYTNOTDBPdFpWYnBuelRUcXhPR1B4UFFPQkp6SjQ?oc=5",
-        "source": "The Washington Post",
-        "published_at": "2026-09-25T04:25:54+00:00",
-        "summary": "U.S. pledges an additional $267 million to contain fast-spreading Ebola The Washington Post"
-      },
-      {
-        "title": "Ebola, twins and women-led conservation: Reporting on gorillas for World Gorilla Day - news",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTh2Vm9SNFBrN2ZZMjBMM3F6OVlJeTBRenRuNk9tWjBvUjZ2elZfVGswd1d5UThuZ0xkQmREWkJINlE5eFVZTDJFbnlCZE9RTkNOeTVaOWdwTzNMZTdPc21KbUVyLXBhWnlPQmR6aUVUTVJpVEtha0drbkNJOWhhTlhCZHRwdjFpclU2TnlicWZqN0owbzF0dDRyUll6VldVZzE5ZWZtWnozSFc3RlV1SjRrTmllb1FRWnhQdG1nczQ?oc=5",
-        "source": "Mongabay",
-        "published_at": "2026-09-24T17:26:28+00:00",
-        "summary": "Ebola, twins and women-led conservation: Reporting on gorillas for World Gorilla Day news - Mongabay"
-      },
-      {
-        "title": "Ebola Outbreak: Current Situation",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-        "published_at": "2026-09-24T07:00:00+00:00",
-        "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)"
-      }
-    ],
-    "related_queries": [
-      "Ebola spreads in DR Congo, putting neighbouring nations at risk",
-      "Health worker shortage strains DRC Ebola response",
-      "Ebola cases, deaths in DR Congo outbreak near 7,900 and 3,800 as virus spreads to 2 more health zones"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "ebola Live Trend Tracker | HantaUpdates",
-      "description": "ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without prov",
-      "canonical": "https://hantamap.online/trend/ebola",
-      "keywords": [
-        "ebola",
-        "ebola tracker",
-        "ebola updates",
-        "ebola live updates",
-        "ebola outbreak",
-        "ebola symptoms",
-        "ebola public health",
-        "ebola source links"
-      ]
-    },
-    "first_seen_at": "2026-05-15T10:02:45+00:00",
     "views_hint": 0
   },
   {
@@ -4099,6 +4172,79 @@
       ]
     },
     "first_seen_at": "2026-05-11T21:42:48+00:00",
+    "views_hint": 0
+  },
+  {
+    "id": "11b022efee54d933d2",
+    "slug": "ebola",
+    "keyword": "ebola",
+    "title": "ebola trend tracker",
+    "description": "ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Breaking News, Latest News and Videos.",
+    "category": "public-health",
+    "geo": "BE",
+    "search_volume": "200+",
+    "traffic_label": "200+",
+    "published_at": "2026-12-21T13:50:00+00:00",
+    "updated_at": "2026-12-21T14:07:36+00:00",
+    "score": 200,
+    "source_url": "https://trends.google.com/trending/rss?geo=BE",
+    "sources": [
+      {
+        "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready - ABC News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeV9ZSy1CRnhoMWVpU2VxTlZ4LUc3YUxQVExfX0NvaFZZZXRzNFUyV1B6S2RZaHdyd1hXX254RGtRRXpwMlNxN3RraVhiVzBhSUxfUFQyajUwcVJOMXRBazFfWHdmbGFSZ0lpWm5tWHQ4MndSblZ3VWdMX1NuMklvSWVrODZUT0JaaFpVcXZ2N1NxWVNfNEFTWXhmcng4M0Vscmpxd0FwZ0tGY0xmSW1PM9IBtgFBVV95cUxQNVhOVmV2WEo5UlFqc2U5QV9TUHhDbXlIUHlIY1lQVTc3TmJ6bXdCNTlncUttc2lmbGg5QzF1UjRnUVlwS3p2b19jSENONllTQXhjQ1RnNmVFV0p1a0hrY2hGMVY3Um5vcXdiUVIzZE1uaGZ0RnQtMmhxeXBqc1dCRTFHMG5LUkh3dXA0X1dwNzlMME4xcGh5NFFyYjFaTGNzamluQU9yYjVIcHdRQkliX0MxRlNyZw?oc=5",
+        "source": "Breaking News, Latest News and Videos",
+        "published_at": "2026-12-21T07:47:45+00:00",
+        "summary": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready ABC News - Breaking News, Latest News and Videos WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response AP News A Deadly Virus Nears a Megacity The New York Times Congo races to contain Ebola as outbreak nears city of 17 million PBS WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC Al Jazeera Quick takes: Ebola raging in DR Congo, top CDC leader exits, new FDA tissue-bank guidance, polio in Africa CIDRAP WHO chief concludes DR Congo visit with"
+      },
+      {
+        "title": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjhvZU9SSFkyeTBkNzBKTFRXSVp1aVNuRWNpY3d4SjBKdENNQ0dVYi1saFR4TzRfUHRmc3Y4U2taNVQ1TmRZSVo4cEtPT1FaOThpVDN4d3ZWVkFQMkZ1VVk3elZTVFVjZDZMVzRmMGMzUTVodEh1cFJ4XzB1Y0hIcDA3RHJSZElYN0VJVVl2V1htQmN1TzdPWFBHWldVTmtFZ3dIUlRTZVNqdk1OaU5ocTJ3WkZDRzY5MzZBLXQ3eWtUQQ?oc=5",
+        "source": "Reuters",
+        "published_at": "2026-12-18T23:15:44+00:00",
+        "summary": "IMF unlocks $755 million for Congo as Ebola outbreak spreads Reuters"
+      },
+      {
+        "title": "Ebola Outbreak: Current Situation",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
+        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+        "published_at": "2026-12-18T08:00:00+00:00",
+        "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)"
+      },
+      {
+        "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yREQ5a3hjMUtRRER6MTN0OXVBLXZxbXByTHlhY0JUQm0xRkdma3BfcDFhMjVSUVlWRkNmLXZwVFJzejVlRkkyVmFvdG0yMXlVak43b21CVQ?oc=5",
+        "source": "UN News",
+        "published_at": "2026-12-21T03:25:10+00:00",
+        "summary": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo UN News"
+      }
+    ],
+    "related_queries": [
+      "A Deadly Virus Nears a Megacity",
+      "Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations",
+      "Number of Ebola cases increases amid ongoing outbreak"
+    ],
+    "map_focus": {
+      "label": "Global",
+      "lat": 20.0,
+      "lng": 0.0,
+      "zoom": 2
+    },
+    "seo": {
+      "title": "ebola Live Trend Tracker | HantaUpdates",
+      "description": "ebola is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without prov",
+      "canonical": "https://hantamap.online/trend/ebola",
+      "keywords": [
+        "ebola",
+        "ebola tracker",
+        "ebola updates",
+        "ebola live updates",
+        "ebola outbreak",
+        "ebola symptoms",
+        "ebola public health",
+        "ebola source links"
+      ]
+    },
+    "first_seen_at": "2026-05-15T10:02:45+00:00",
     "views_hint": 0
   },
   {
@@ -8512,152 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-08-13T13:01:09+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "f45add6ca28d071125",
-    "slug": "ebola-outbreak",
-    "keyword": "ebola outbreak",
-    "title": "ebola outbreak trend tracker",
-    "description": "ebola outbreak is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: CBS News.",
-    "category": "public-health",
-    "geo": "AE",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-08-11T19:00:00+00:00",
-    "updated_at": "2026-08-12T04:45:34+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=AE",
-    "sources": [
-      {
-        "title": "Congo Ebola death toll tops 2,000 as outbreak becomes fastest spreading on record",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ29Gb01aa0p4ekhjX2ZYa2Y5NWViTlJ4aC1JZmY1UmozLW0yQnNYWUVqTkhKLS1Wcm5fREszUTlfeVVkWk5QbXdFOU5GX2p3Ql9YS1FOcG9URkNSdFVCWWJoc0FYU0RUUjVVMEswcUhnTHdlQUVXcWx3OWlCb1ZIRWhRSm93NG9ZblZjTw?oc=5",
-        "source": "CBS News",
-        "published_at": "2026-08-11T09:01:00+00:00",
-        "summary": "Congo Ebola death toll tops 2,000 as outbreak becomes fastest spreading on record CBS News Congo says 2,000 people have died in history’s fastest-growing Ebola outbreak CNN WHO says Congo’s fast-moving Ebola outbreak started months before it was declared AP News Ebola deaths surpass 2,000 in Democratic Republic of Congo The Washington Post Ebola started in DR Congo earlier and officials are playing catch-up, WHO warns BBC DRC Ebola death toll passes 2,000 amid fastest-growing outbreak on record aljazeera.com WHO: Ebola outbreak began in February, deaths near 2,000 CIDRAP Congo Ebola deaths sur"
-      },
-      {
-        "title": "New transmission from animals likely caused Congo-Uganda Ebola outbreak, study says",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd1U2aUloR0p0a1VmSUhaZjh3RGllRjBscTBvNkxWeXBqRUdVRUpDUTNNakszRlFaci02UXJrVldFMEZiZVJZY1oxc1VtelRZLXhxRUhHWGNjaklkMjdjcllfTGdTOXR4ZGFBQVo1R3lOc0dPSDA1MWlia29FRjN4YlUwaG5DclkzWExoY0tZN0tkV3pJb3JDUE5tRnJWSlpPaUdHN2QzMHJ2b1FxQXk3TjBYTzRSMXVaTlJkOWluVW9VT1FHWXdQTU1uQlBxc0hSLVloUzZIY3l6UHpONWxPcHNlZw?oc=5",
-        "source": "Reuters",
-        "published_at": "2026-08-11T13:15:43+00:00",
-        "summary": "New transmission from animals likely caused Congo-Uganda Ebola outbreak, study says Reuters"
-      },
-      {
-        "title": "Ebola Outbreak: Current Situation",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-        "published_at": "2026-08-07T11:58:09+00:00",
-        "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)"
-      },
-      {
-        "title": "Congo says 2,000 people have died in history’s fastest-growing Ebola outbreak",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSF9yUjNXX2h4OXJYMjN4LUdDRS03dGd6MmwzWXM4azBtY2FPMW0zcGsyRXNoRHBoZEhERXNUOTFfd3RYOEhvVEF0WEZuLVp1X0JtdUFFZWlVNlVyeXgtR05sUkc5c19CWW85WmZYRWRCNG9YSHVJVU4xUDZCWjEydDNpSHY1WGs?oc=5",
-        "source": "AP News",
-        "published_at": "2026-08-11T18:02:00+00:00",
-        "summary": "Congo says 2,000 people have died in history’s fastest-growing Ebola outbreak AP News"
-      }
-    ],
-    "related_queries": [
-      "Africa CDC and WHO call for urgent, community-led action to contain Ebola in the DRC",
-      "DRC LTC Logistics Ebola Response - 1 – 31 July 2026",
-      "Ebola started in DR Congo earlier and officials are playing catch-up, WHO warns"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "ebola outbreak Live Trend Tracker | HantaUpdates",
-      "description": "ebola outbreak is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links wit",
-      "canonical": "https://hantamap.online/trend/ebola-outbreak",
-      "keywords": [
-        "ebola outbreak",
-        "ebola outbreak tracker",
-        "ebola outbreak updates",
-        "ebola outbreak live updates",
-        "ebola outbreak outbreak",
-        "ebola outbreak symptoms",
-        "ebola outbreak public health",
-        "ebola outbreak source links"
-      ]
-    },
-    "first_seen_at": "2026-07-20T21:59:26+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "e1b2f110a7c715f123",
-    "slug": "dr-congo",
-    "keyword": "dr congo",
-    "title": "dr congo trend tracker",
-    "description": "dr congo is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: BBC.",
-    "category": "public-health",
-    "geo": "AE",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-08-01T20:00:00+00:00",
-    "updated_at": "2026-08-02T02:25:30+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=AE",
-    "sources": [
-      {
-        "title": "Ebola Bundibugyo strain outbreak worst ever in DR Congo, WHO says",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TMlRXMTFSYkpLaDdURzA5cnF3V2p3U2hkcVNvejdaMjlhZkszb3NHd3RlTXoxSlk1cDV3dGdaTE1FX2J6TmtrdlRVS0tWQnJ2d0thY21UdXV3UQ?oc=5",
-        "source": "BBC",
-        "published_at": "2026-08-01T16:16:16+00:00",
-        "summary": "Ebola Bundibugyo strain outbreak worst ever in DR Congo, WHO says BBC DR Congo Ebola outbreak becomes world's second-largest ever dw.com Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)"
-      },
-      {
-        "title": "Ebola outbreak: Where DR Congo failed in containing the virus, Uganda succeeds",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMkQ0WlhrRG5sbThWVnZfenYzUW1MRzFuRHhHeHlXNjgyRUppb0wzcjQ0UTFxNkFua0JaZTByZGZuMHpOZVRoTnRTU1V0UlplbC1LWUhwMlU1Qmpy?oc=5",
-        "source": "BBC",
-        "published_at": "2026-08-01T23:03:15+00:00",
-        "summary": "Ebola outbreak: Where DR Congo failed in containing the virus, Uganda succeeds BBC"
-      },
-      {
-        "title": "DR Congo’s cobalt boom carries an unwanted cargo: uranium",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdEZWcFNfc0szd1FlU0VwU1RQTUJnY01UZ0ZRdmVDc1VDLXdlM1dlQ1pCTF9UZDV2dy0tb19leXJTdXkxZUwyQmIxcFcwMGh2Z2IxRFhYYldHd05ZM1ZkbHM5djEybHllRU5Dc3VieWRrRHJRVVlVdUFjMEgtZE5leXR6V1E?oc=5",
-        "source": "Financial Times",
-        "published_at": "2026-07-30T09:00:01+00:00",
-        "summary": "DR Congo’s cobalt boom carries an unwanted cargo: uranium Financial Times"
-      },
-      {
-        "title": "DR Congo: Opposition fury as Tshisekedi edges closer to third term",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc2x6Tng4UVJwX0xKcXpnS29sRlVLZGFJSHBPQnhPS2dDNUdHTmVLSUtKWXRIVVd3NGFXSFRvZXo0N3Z5Y241SUV2WFFZWUZYV3hPc3dmWkJBR3VsSDFUSGJRSXphM18yZ0FmeUJjbkJWVm8tMFVJVVE0eFlvcnhFSEpCT2hPMjdLLS1nN2Y3Z2Z5QUQ5RDZZSkVZR0kwSDZEZjY0MkxmRdIBrAFBVV95cUxPbmdNaFRyMkdOTXFEWXpRUGpVTlNYT1JMbVQ5NS03WWlHRnlVd1JpYUw1ckFwX3lMcDNzcVZXTGVKWXF1SF9ZbzJsWk5CWFZzUE1sLXByRE1NTzhEMVdMQmlaZkwwZW5NRERWZW4tdHFlRmdlSC1QUE5RWDZGMXd5b3VmZmdDNkhtWmhQMGFodlUtVWdLWDNzd29UM1hLc0dwaWZTeUJIak5BRjZ1?oc=5",
-        "source": "africanews.com",
-        "published_at": "2026-07-30T03:44:11+00:00",
-        "summary": "DR Congo: Opposition fury as Tshisekedi edges closer to third term africanews.com"
-      }
-    ],
-    "related_queries": [
-      "Ebola Bundibugyo strain outbreak worst ever in DR Congo, WHO says",
-      "DR Congo Ebola epidemic becomes world’s second largest outbreak",
-      "Today's top news: Democratic Republic of the Congo, Occupied Palestinian Territory, Lebanon"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "dr congo Live Trend Tracker | HantaUpdates",
-      "description": "dr congo is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without p",
-      "canonical": "https://hantamap.online/trend/dr-congo",
-      "keywords": [
-        "dr congo",
-        "dr congo tracker",
-        "dr congo updates",
-        "dr congo live updates",
-        "dr congo outbreak",
-        "dr congo symptoms",
-        "dr congo public health",
-        "dr congo source links"
-      ]
-    },
-    "first_seen_at": "2026-08-02T02:25:30+00:00",
     "views_hint": 0
   }
 ]
