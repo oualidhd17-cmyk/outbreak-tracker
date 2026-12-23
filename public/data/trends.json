@@ -8004,6 +8004,79 @@
     "views_hint": 0
   },
   {
+    "id": "8e148aae0f863915c6",
+    "slug": "frankrijk",
+    "keyword": "frankrijk",
+    "title": "frankrijk trend tracker",
+    "description": "frankrijk is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: CNN.",
+    "category": "public-health",
+    "geo": "BE",
+    "search_volume": "100+",
+    "traffic_label": "100+",
+    "published_at": "2026-12-23T08:30:00+00:00",
+    "updated_at": "2026-12-23T09:32:08+00:00",
+    "score": 100,
+    "source_url": "https://trends.google.com/trending/rss?geo=BE",
+    "sources": [
+      {
+        "title": "They chased their dreams of living in southern France. Then summer arrived",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzFsdHk5YnJ5QVVPeDZUX1dEMWltelpMRTBIanpJMEdVb2VQdlJ0dmgwbWVfRGcxM2JMOGpsY2RXcmlpemNlWW5UYUZyV1Q3VWFrOXZyTkExVFY2WGlCa2JRcEQtMl9aVDIwVzhmczVicU5VbzFROFA5eDNCTTQ2dXFIb0lUb1JBX0ROM285c2VWUQ?oc=5",
+        "source": "CNN",
+        "published_at": "2026-12-22T10:00:22+00:00",
+        "summary": "They chased their dreams of living in southern France. Then summer arrived CNN"
+      },
+      {
+        "title": "New Public Health Alerts report highlights 2 MERS cases in France",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWFhalRvTXlxRVZveTZfbkl3THhnRE4xRmhtZkg1cXkxT2dzRzB3RjVZMWlTQnNHYlVUbkVWZDhWRVRjWjhhX1djQ2lqeXB3SWlENDYzeFBWYTQzMHRMUVVTeTN0LUU0N0pfMi1URHlWWkRNSHE4NjlIS09SM0ZpT3ZKVktfUFhZSlpSMTRJV2JMLV9RNjV6NWFWYmM0Zjg?oc=5",
+        "source": "CIDRAP",
+        "published_at": "2026-12-22T15:02:00+00:00",
+        "summary": "New Public Health Alerts report highlights 2 MERS cases in France CIDRAP"
+      },
+      {
+        "title": "Despite forcing soldiers from the US, Germany and France to leave, Niger allowed another Western military power to stay and flourish",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONG0zUEE0R1M5a2hJVnhJUWoyWXE3emJwS3h0LUFJckc1N1B1Y0VpTVdreVgtSTNZNlM1eFZLV0lHRy0zNDRVOUFKUV9DZ2g0ZEJQektDT2JpQ3lUWnpKTTBOTWZ4blNnUnV4bkRtQjBsMWRGcHp3X2FtcFNkZS14aldPZmFtYVpkamJxRFRmSDhMX3F4bl9zV19zMXZyMjdhU2pKNDFaeXAtejFQa0Viakw3RGFaSjdPR211MDlPR2dINEl2MTVGYmlNYUN6LUNv?oc=5",
+        "source": "Business Insider Africa",
+        "published_at": "2026-12-22T08:45:48+00:00",
+        "summary": "Despite forcing soldiers from the US, Germany and France to leave, Niger allowed another Western military power to stay and flourish Business Insider Africa"
+      },
+      {
+        "title": "France is about to be taught a lesson Britain learnt 30 years ago",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzhrOHFJbTRKdUoyYkU1UHhnQW5peWo1X1lhRlFhMnZwT0g0N3k2cXRTaWkzSmU4Szd2TUJUSkRneWpsUEdRNV9YSng5YUpaZ2ZOWjRvaVZnR25MUGVSUTQtc1lwdmRSSHVfSkNrTXI0cUtrNjF6WGI3aTBZWVR3cWFoOW8wNjdtSFVlbERyWi16SXpzemo0U1ByazB2N1Q0TTZRd2h6bXVFSC01?oc=5",
+        "source": "The Telegraph",
+        "published_at": "2026-12-22T14:46:00+00:00",
+        "summary": "France is about to be taught a lesson Britain learnt 30 years ago The Telegraph"
+      }
+    ],
+    "related_queries": [
+      "Frankrijk leent volgend jaar een recordbedrag van 340 miljard euro",
+      "‘Voor een sterker Europa’: België en Frankrijk sluiten akkoord over ‘voorwaartse nucleaire afschrikking’ tegenover Rusland",
+      "Schuilen onder Frankrijks nucleaire paraplu? ‘Het is niet Frankrijk beslist en Nederland betaalt’"
+    ],
+    "map_focus": {
+      "label": "Germany",
+      "lat": 51.1657,
+      "lng": 10.4515,
+      "zoom": 5
+    },
+    "seo": {
+      "title": "frankrijk Live Trend Tracker | HantaUpdates",
+      "description": "frankrijk is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without ",
+      "canonical": "https://hantamap.online/trend/frankrijk",
+      "keywords": [
+        "frankrijk",
+        "frankrijk tracker",
+        "frankrijk updates",
+        "frankrijk live updates",
+        "frankrijk outbreak",
+        "frankrijk symptoms",
+        "frankrijk public health",
+        "frankrijk source links"
+      ]
+    },
+    "first_seen_at": "2026-12-23T09:32:08+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "0198530790626915a1",
     "slug": "polar-vortex",
     "keyword": "polar vortex",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-08-23T09:23:44+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "98a33b2a02b398010d",
-    "slug": "ebola-congo",
-    "keyword": "ebola congo",
-    "title": "ebola congo trend tracker",
-    "description": "ebola congo is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: BBC.",
-    "category": "public-health",
-    "geo": "NL",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-08-13T11:30:00+00:00",
-    "updated_at": "2026-08-13T13:01:09+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=NL",
-    "sources": [
-      {
-        "title": "Ebola outbreak on track to be deadliest ever, WHO chief says",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Ml84WmN0dzlBUlBWbEdjZlYwby12SkljazdLcnlSNnNjSjNFaS1wZXhib0NCSTNnWDViODV1NmhPMW9RMXBXNkNGZ2FwVEdvT012bTQwcHZBdw?oc=5",
-        "source": "BBC",
-        "published_at": "2026-08-13T01:31:21+00:00",
-        "summary": "Ebola outbreak on track to be deadliest ever, WHO chief says BBC DR Congo Ebola outbreak set to become deadliest on record, WHO warns Al Jazeera Congo Ebola death toll tops 2,000 as outbreak becomes fastest spreading on record CBS News New transmission from animals likely caused Congo-Uganda Ebola outbreak, study says Reuters Congo says 2,000 people have died in its Ebola outbreak, the fastest growing on record AP News WHO says Congo's fast-moving Ebola outbreak started months before it was declared ABC News - Breaking News, Latest News and Videos Ebola deaths top 2,000 as scientists race to d"
-      },
-      {
-        "title": "EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 13, Data as of 09 August 2026",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblo5dzBZOTB0ekp2VExaYUVua2FCdzU4ZGM0Z1FDS0ZoWm5PWElCYVBsdmsyODlfQlF4bTNQak9IaXBlUnloNkRGNlA3WUFuOHFQclBuOTY3UUNWSGozX2dCbm9hZm14Tk1RUmVzZ00xYlFuOHRqMzBwVzZIZE1BMEJVcHRJTF9zT2puWENuRU1yaVBpbW5NbmRycmd1TWx6OTB6NG1BakRHSzNnUjZhVFlrRmctYm9K?oc=5",
-        "source": "WHO | Regional Office for Africa",
-        "published_at": "2026-08-09T07:00:00+00:00",
-        "summary": "EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 13, Data as of 09 August 2026 WHO | Regional Office for Africa"
-      },
-      {
-        "title": "This Ebola outbreak has claimed over 2,000 lives. Here’s why it is so hard to contain",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzFkRjZCbGVpa3I2ZFg2bFYyUVBkbFZLMFVFc3RYNEZkams0NVhYYjk0UjMxclBoeWdXRHRZeWVvSFlpSEZhdlBabHRkZHpXcFo2c1JHMDlzaVZwbnAwT05kcmttdTdKUGZzOWk5LWJUQVIyemxUOTNOZTZEcVd1ektXWmNjMGJXQzlMVFhuTVNab0h0T2M3dkFHYjA2Zw?oc=5",
-        "source": "AP News",
-        "published_at": "2026-08-11T14:18:00+00:00",
-        "summary": "This Ebola outbreak has claimed over 2,000 lives. Here’s why it is so hard to contain AP News"
-      },
-      {
-        "title": "A Patient’s Final Breath in a Congolese Ebola Ward",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGhQSWpxczNSVmFuaklESGF6SEhDb1NDU25fLVp6YUdaaG4wOU9CejJnTnNoXzZpcVd3dWw2dnhCUEVwaXZwRmx5U3NGR1BVckhZOTM3dzBxSGlCdmpRb2dvNVNOWkxNdHFzRV9zaGZQTmVvaFRqd0J6Tm5Gd1FzVTNaWQ?oc=5",
-        "source": "The New York Times",
-        "published_at": "2026-08-13T09:02:03+00:00",
-        "summary": "A Patient’s Final Breath in a Congolese Ebola Ward The New York Times"
-      }
-    ],
-    "related_queries": [
-      "Ebola outbreak on track to be deadliest ever, WHO chief says",
-      "DR Congo Ebola outbreak set to become deadliest on record, WHO warns",
-      "Deadly disease outbreak kills 2,000 as experts reveal what Americans should know"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "ebola congo Live Trend Tracker | HantaUpdates",
-      "description": "ebola congo is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links withou",
-      "canonical": "https://hantamap.online/trend/ebola-congo",
-      "keywords": [
-        "ebola congo",
-        "ebola congo tracker",
-        "ebola congo updates",
-        "ebola congo live updates",
-        "ebola congo outbreak",
-        "ebola congo symptoms",
-        "ebola congo public health",
-        "ebola congo source links"
-      ]
-    },
-    "first_seen_at": "2026-08-13T13:01:09+00:00",
     "views_hint": 0
   }
 ]
