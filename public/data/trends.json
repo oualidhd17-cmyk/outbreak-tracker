@@ -8004,6 +8004,79 @@
     "views_hint": 0
   },
   {
+    "id": "87dbbc126f8762c6c8",
+    "slug": "salmonella",
+    "keyword": "salmonella",
+    "title": "salmonella trend tracker",
+    "description": "salmonella is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Centers for Disease Control and Prevention | CDC (.gov).",
+    "category": "public-health",
+    "geo": "PL",
+    "search_volume": "100+",
+    "traffic_label": "100+",
+    "published_at": "2026-12-23T20:50:00+00:00",
+    "updated_at": "2026-12-24T01:08:45+00:00",
+    "score": 100,
+    "source_url": "https://trends.google.com/trending/rss?geo=PL",
+    "sources": [
+      {
+        "title": "Preventing Salmonella Infection",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIeXp6cVVZS1h1T0xyc2F5VWFQdy1pX2hIRC14TmlxcTJBUXQyTzM5eG9YcWJUY2tpRnc3emxMWWpJNEkxTVQtdUlMWmxZQWhFcUpuVGZtYl83ZUJkcDhWTEZB?oc=5",
+        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+        "published_at": "2026-12-18T08:00:00+00:00",
+        "summary": "Preventing Salmonella Infection Centers for Disease Control and Prevention | CDC (.gov)"
+      },
+      {
+        "title": "UK salmonella outbreak linked to this pre-cut supermarket fruit, watchdog finds",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3VBSUkzWHdCQ0pONkdWVkJoZkw2d3Y2eE1YUWJmNnJ4SHFHT0pIWUhXRVdyS21qaDlvYkJGU2tsU2pwdVNTQmRWRXVLLXhQeEV6S01QU3hGLTZVcG10b0Y4TnpRVFdEbmZQZzJSYzVPYlZ4QWs3Sl94VFktVlhCOXV6X2M3MThtMW4zRENFTXdVNHQtdlpNQTBJVXR5bDdVcFE?oc=5",
+        "source": "The Independent",
+        "published_at": "2026-12-23T07:04:00+00:00",
+        "summary": "UK salmonella outbreak linked to this pre-cut supermarket fruit, watchdog finds The Independent"
+      },
+      {
+        "title": "FDA Added a Salmonella Muenster Outbreak to Its Table on December 22: Four Sick, No Food Named, Traceback, Inspection and Sampling Already Under Way. The Bareilly File Is Up to 10, Two Enteritidis Outbreaks and the 52-Person Listeria Outbreak Have",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOY29VeVpCWWVud0NxYjdPWW1TNzljOVdaS01YT3BhUTlBR1NFTGNySFVlRU9aTXFUa0FNUENXMWxPeHRFeFk2S3UtYWZULWl5ZDFrRFBCMTh4aE05YkZJdjdGTGN1Z1F5Sm1WcEp1MjA1NXRpRndXbHZQeHdpNFZSR0dhdThJYmg1LThKeXNWQXZqamNpUVZGc1NJR1JYdWgzX3JWSV9ZbGVnZ0Y4MW56RUVEWW0xUE15QlJJMjAwMWhLN0JWRkVnRXJoak9oVU1MemFmWHpITnpZT1M1US1FOVJ5Rm5PblBuSmpoR3E4OFVfSjJtazZoUDEyZWJpNEEzZExCZU5EaF9BR2lUeHo5RDRRUC1EOFYzZFhzcHdCRkdueHpkenpEZzV2dmxUV0NETXpwOUJVNmZEakx4dTAtTXdHNUFKUWhKbkhTS2RzNHR4cnBlNVB5M1B4MXRydkdUcmJacQ?oc=5",
+        "source": "Food Poison Journal",
+        "published_at": "2026-12-23T16:40:58+00:00",
+        "summary": "FDA Added a Salmonella Muenster Outbreak to Its Table on December 22: Four Sick, No Food Named, Traceback, Inspection and Sampling Already Under Way. The Bareilly File Is Up to 10, Two Enteritidis Outbreaks and the 52-Person Listeria Outbreak Have Food Poison Journal"
+      },
+      {
+        "title": "Salmonella Source Found? UK Links Outbreak to Imported Mango. Who Is Liable?",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3em41YzJzUUdHc2tvRlg0TEdQTWRESHk1UWI0NkdqT1R3T1pRRWxoX3l1enFTSE9CeHE0dVFxT3U0ai1WXzRYQXVyeFFwQzhEOWdlSE1sZ2dhVU9tRUZaR1FxblFpVDVkN04tUkVEdFY?oc=5",
+        "source": "Diplomacy and Law",
+        "published_at": "2026-12-23T11:27:26+00:00",
+        "summary": "Salmonella Source Found? UK Links Outbreak to Imported Mango. Who Is Liable? Diplomacy and Law"
+      }
+    ],
+    "related_queries": [
+      "Horror food sickness as popular supermarket fruit kills one and puts nine in hospital",
+      "Mango traceback links 43-case Salmonella outbreak to a shared supplier",
+      "Salmonella Signs And Symptoms: 43 Cases And One Death Confirmed In UK Outbreak"
+    ],
+    "map_focus": {
+      "label": "United Kingdom",
+      "lat": 55.3781,
+      "lng": -3.436,
+      "zoom": 5
+    },
+    "seo": {
+      "title": "salmonella Live Trend Tracker | HantaUpdates",
+      "description": "salmonella is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without",
+      "canonical": "https://hantamap.online/trend/salmonella",
+      "keywords": [
+        "salmonella",
+        "salmonella tracker",
+        "salmonella updates",
+        "salmonella live updates",
+        "salmonella outbreak",
+        "salmonella symptoms",
+        "salmonella public health",
+        "salmonella source links"
+      ]
+    },
+    "first_seen_at": "2026-12-24T01:08:45+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "8e148aae0f863915c6",
     "slug": "frankrijk",
     "keyword": "frankrijk",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-09-01T08:17:02+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "44681ac9f4268c4178",
-    "slug": "silicosis",
-    "keyword": "silicosis",
-    "title": "silicosis trend tracker",
-    "description": "silicosis is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Milken Institute School of Public Health.",
-    "category": "public-health",
-    "geo": "ES",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-08-23T08:50:00+00:00",
-    "updated_at": "2026-08-23T09:23:44+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=ES",
-    "sources": [
-      {
-        "title": "New Research Documents Growing Silicosis Epidemic Among Quartz Countertop Workers",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVlNVVJWaHBTU0UzUkJadk11QlBUU2dvcHpMTWpoSG4yLVhSLXVRVWRjemZ1NkpTUmpmeEcxNGo4WE5LYUE4TGRfSktKYWhXWW5qZUZqVFY3SVZ4eWI5MU1CZ2R1X1M2aGI2RnczVUduSDB3TWR4NFRWSE9MTlFDd3FjOHFjcEFyZ0xhTmpJTjR4UWpnYmxCRmZVTHU3RTFHd2dTM2ZkeWc1WEVCbHpn?oc=5",
-        "source": "Milken Institute School of Public Health",
-        "published_at": "2026-08-12T07:00:00+00:00",
-        "summary": "New Research Documents Growing Silicosis Epidemic Among Quartz Countertop Workers Milken Institute School of Public Health"
-      },
-      {
-        "title": "Public Health Alerts: Silicosis among workers fabricating engineered stone (‘quartz’) countertops in California, 2019-2026",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2otd0NuYzN1U3kydEQyRHZ6bWV6UnRnaW5fdndWN1VEZ3A4ZmtsQkw0ZTZMZDNoc0NqYTlwbjZzTC1JenZWZzZTUDA5V3ZqRDlBdG5NYzlMaEpSZGpmUTNIZnNIb2xxbnJvQTJJLThLcC14a1NOOTdCYXc4Ukh6LXJuVkdRQVZ4TGtZNGFRbm1kbVdoSnNFNE9OV1c1NzNndVhiTVJRQTZaWERYclN0UjR3N213M1NCU0plTFVR?oc=5",
-        "source": "CIDRAP",
-        "published_at": "2026-08-12T07:00:00+00:00",
-        "summary": "Public Health Alerts: Silicosis among workers fabricating engineered stone (‘quartz’) countertops in California, 2019-2026 CIDRAP"
-      },
-      {
-        "title": "Hundreds of California quartz countertop workers developed an incurable lung condition. Dozens died",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk4xbU0tTkFnQmlnM2tNVzVYNWlpbTQwc2s1TmNpbFMxQWxsQmNXY2J3ZjJWS2lHTC1HUnh1NExWWGF6X0ZzS0VLdlJxNHl2NF9ETExlbWk4SXN5Qk5CeXd1bkJpejF4RkJzLU1FV1FDNnBOcXVRNmhvRjRHS2hDWlhOSDNRdEFCVUJFcw?oc=5",
-        "source": "KCRA",
-        "published_at": "2026-08-14T07:00:00+00:00",
-        "summary": "Hundreds of California quartz countertop workers developed an incurable lung condition. Dozens died KCRA"
-      },
-      {
-        "title": "The Risk of Silicosis from Hydraulic Fracturing",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNVp3WUNFdnlLS1plUXJZUXFBWGtzM1VJeDFFUUlRYzFMY3RxQ1ItVXlqNk00RlF5Q3pILV94WlhQQ2VnOEtkUjRpQ2k3VGtYdWJkQmRZMEFpWXl1eEZaekhCVUgxUjQ1SlhvZG82ZFlHcV9lSTVxYUZnMVJfZmRsMnc3SWl6bDlCT280YjdxUmM3cm1sNEFPa2gwS21mcHJKMHZmTnVHSlVHd0cxRmF0SXl3bXI?oc=5",
-        "source": "Physician's Weekly",
-        "published_at": "2026-08-19T19:46:31+00:00",
-        "summary": "The Risk of Silicosis from Hydraulic Fracturing Physician's Weekly"
-      }
-    ],
-    "related_queries": [
-      "Los casos de silicosis crecen y Trabajo multiplica por cinco las multas a empresas: “Me falta el aire”",
-      "Silicosis por encimeras: los casos se multiplican por ocho",
-      "La silicosis, la enfermedad que ya no viene de las minas y que no deja de crecer en España"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "silicosis Live Trend Tracker | HantaUpdates",
-      "description": "silicosis is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without ",
-      "canonical": "https://hantamap.online/trend/silicosis",
-      "keywords": [
-        "silicosis",
-        "silicosis tracker",
-        "silicosis updates",
-        "silicosis live updates",
-        "silicosis outbreak",
-        "silicosis symptoms",
-        "silicosis public health",
-        "silicosis source links"
-      ]
-    },
-    "first_seen_at": "2026-08-23T09:23:44+00:00",
     "views_hint": 0
   }
 ]
