@@ -2357,79 +2357,6 @@
     "views_hint": 0
   },
   {
-    "id": "4920642712e3b97386",
-    "slug": "mers",
-    "keyword": "mers",
-    "title": "mers trend tracker",
-    "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
-    "category": "public-health",
-    "geo": "NG",
-    "search_volume": "500+",
-    "traffic_label": "500+",
-    "published_at": "2026-12-21T11:20:00+00:00",
-    "updated_at": "2026-12-21T14:08:00+00:00",
-    "score": 500,
-    "source_url": "https://trends.google.com/trending/rss?geo=NG",
-    "sources": [
-      {
-        "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVUxOWlndW1Rb3pNOUYzWkUyMUJLQm1QamVMaEpDVlBqcDdud1N3TXdMTnIzQ18xRDl0ZzlmVDdfRWVFbFV1TDZDSFFDMWUtYXNGQzdfTFkwc2hpY2hONHRiWF9OTEJuak5PcmphVXBhblp6cUNIeFZCMXYyRUtyUzJGZ0NxdDBp?oc=5",
-        "source": "The New York Times",
-        "published_at": "2026-12-21T09:46:24+00:00",
-        "summary": "China Confirms 3 MERS Cases, Its First in More than a Decade The New York Times China confirms first MERS cases since 2015, with one death CNN China confirms first Mers virus cases since 2015, including one death The Guardian WHO Probes Unexplained Spread of Deadly MERS Virus in China Bloomberg.com China confirms three MERS cases to WHO Al Jazeera Health officials race for answers over fatal camel virus outbreak in China The Telegraph What is MERS? China reports first cases of the virus since 2015 Euronews.com China Confirms First MERS Cases Since 2015, One Dead as Mystery Deepens Newsweek MER"
-      },
-      {
-        "title": "What is known about MERS, the deadly virus that has resurfaced in China? | Severe illness can cause organ failure | Inshorts",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZHeVNDcHc1UWtUT3JBbnhYeURmM0Zacm1sRnpqdFNFNVBjMlBId3dUa2cwc202X1l5TXJ5ZUM0RE54Z1U5YlJLaldIUGJNOFRjUHpNdXZhZEFQcFFlaXNVbnU0Z2tjVXd1NlZuUXZIdkVTU3lwRmxSWFdNanJhSElvcUhFWllEclU5SkxFalBZZDhHSVd5ZzAwMXBKX1RDUFRxSTVhX1pOR0dQUnY3eFpWLXhJZ9IBuwFBVV95cUxOYXNpUkhxTTdKcDdvelM3UVpsSVNmY1JkMDc0Q1F6VDYzRVVTWVBMaVdqUXhyS3NWS3g0d0pSbE1jZ1hGX1J0WUVqZi1NS0tMQ05QOHJSX3JzMldteUQtOF9JNEgwTTVSTnVLbUVOcUhGQnZJY2pNRE5Md04wcnQxUmNoN0NYZTVmYUF6V1dsVVhMcGNhd29YQnQ5TUo5WXVkeXpKcUphRUNJMVI0c1pSUVVLaDQ5QnNRX0pj?oc=5",
-        "source": "Inshorts",
-        "published_at": "2026-12-20T02:32:26+00:00",
-        "summary": "What is known about MERS, the deadly virus that has resurfaced in China? | Severe illness can cause organ failure | Inshorts Inshorts"
-      },
-      {
-        "title": "China reports 3 Middle East respiratory syndrome (MERS) cases",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1ZIZm9NcE05OEprM1dtUWExMlRyQm9tZWtqTWhBYTJGaWx6am8yWHFkZUc1UV9DWFRHS0FpWXdVdGpLY0NnbGhnTmQ3VXBWdkxiRGZyU0J6RXhCUUYxZnNYY2FjODA1cFFtWVAwWGF1OExxbDNKWmJRZDhTekdTeXBURE5pVkE?oc=5",
-        "source": "Outbreak News Today",
-        "published_at": "2026-12-21T01:39:54+00:00",
-        "summary": "China reports 3 Middle East respiratory syndrome (MERS) cases Outbreak News Today"
-      },
-      {
-        "title": "EXPLAINER – What is MERS, the deadly virus detected again in China?",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEMyUjFHQjBxTm16dV9OYUNIX3FjNDhMbFBSaVNVeTYtb2pEYURfOUhTUTNUd0RvQ2w5TEJnUzUxaVFla2pKTlhRNE83X2FlWV9rRjNWU0cxcHNNLXpJX1hOeE4tSkdLcl9JV3YtSklXTW9FcTZhS0lnVnBGTlFLRDR3ckVDZzloREdnQ3VCd2lVano2RWRHaFpIdWx3MVRUNjROb1RLdE0?oc=5",
-        "source": "Anadolu Ajansı",
-        "published_at": "2026-12-21T11:24:57+00:00",
-        "summary": "EXPLAINER – What is MERS, the deadly virus detected again in China? Anadolu Ajansı"
-      }
-    ],
-    "related_queries": [
-      "China confirms three MERS cases to WHO",
-      "China confirms first Mers virus cases since 2015, including one death",
-      "China confirms first MERS cases since 2015, with one death"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "mers Live Trend Tracker | HantaUpdates",
-      "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without provi",
-      "canonical": "https://hantamap.online/trend/mers",
-      "keywords": [
-        "mers",
-        "mers tracker",
-        "mers updates",
-        "mers live updates",
-        "mers outbreak",
-        "mers symptoms",
-        "mers public health",
-        "mers source links"
-      ]
-    },
-    "first_seen_at": "2026-12-21T14:08:00+00:00",
-    "views_hint": 0
-  },
-  {
     "id": "a0ed96e5789676de05",
     "slug": "mers-china",
     "keyword": "mers china",
@@ -4172,6 +4099,79 @@
       ]
     },
     "first_seen_at": "2026-05-11T21:42:48+00:00",
+    "views_hint": 0
+  },
+  {
+    "id": "13d172a3867870373d",
+    "slug": "mers",
+    "keyword": "mers",
+    "title": "mers trend tracker",
+    "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: The New York Times.",
+    "category": "public-health",
+    "geo": "BR",
+    "search_volume": "200+",
+    "traffic_label": "200+",
+    "published_at": "2026-12-25T17:20:00+00:00",
+    "updated_at": "2026-12-25T18:15:47+00:00",
+    "score": 200,
+    "source_url": "https://trends.google.com/trending/rss?geo=BR",
+    "sources": [
+      {
+        "title": "What to Know About the Mysterious New Coronavirus Cases in China",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc?oc=5",
+        "source": "The New York Times",
+        "published_at": "2026-12-22T14:32:06+00:00",
+        "summary": "What to Know About the Mysterious New Coronavirus Cases in China The New York Times Source of Mers virus cases in China remains unexplained BBC WHO says Chinese authorities reported no epidemiological links between MERS cases Reuters Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus World Health Organization (WHO) I Hate to Bring This Up, but Another Coronavirus Has Surfaced in China ZME Science Chinese Authorities Haven’t Found Link Between 3 MERS Cases, WHO Says Forbes A Deadly Coronavirus Is Back in the Headlines. Should We Be Worried? Katie Couri"
+      },
+      {
+        "title": "New Public Health Alerts report highlights 2 MERS cases in France",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWFhalRvTXlxRVZveTZfbkl3THhnRE4xRmhtZkg1cXkxT2dzRzB3RjVZMWlTQnNHYlVUbkVWZDhWRVRjWjhhX1djQ2lqeXB3SWlENDYzeFBWYTQzMHRMUVVTeTN0LUU0N0pfMi1URHlWWkRNSHE4NjlIS09SM0ZpT3ZKVktfUFhZSlpSMTRJV2JMLV9RNjV6NWFWYmM0Zjg?oc=5",
+        "source": "CIDRAP",
+        "published_at": "2026-12-22T15:02:00+00:00",
+        "summary": "New Public Health Alerts report highlights 2 MERS cases in France CIDRAP"
+      },
+      {
+        "title": "Middle East respiratory syndrome (MERS)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTi1mM0FsQVRGdUFWN2NrWVRRakxHLWNNOGFCbDZJSzl0T1ltUFJraWwzZFVIM29KcGI0ZVFQcThWcDJhVTM0dERFZllabUVGOWdTY291b0IwUkt2MjNTM0djNVRzb0M0SE1IMGt6UEw0b1VUSzZDalNtZlBIenJBUlpzUXk0RFlTVGt3SXJHOW9MeEhGb3RFZDFYbmtOVHNBbkp5NnNtNA?oc=5",
+        "source": "World Health Organization (WHO)",
+        "published_at": "2026-12-24T08:00:00+00:00",
+        "summary": "Middle East respiratory syndrome (MERS) World Health Organization (WHO)"
+      },
+      {
+        "title": "What to Know About the MERS Cases Reported in China",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wM2tTT25fWXZtenNRM2pTZ2xRUjI5cXFvTGt2TTBSV1c2SWR6V2JPb1I0aW9GUmJTNmE3N3psby00ai1UX19qa00yOUVMTzRMakpDcW9ScEROdGFOeHNYZDBsU0lhSjdDN192Mk5OSmF3MHc?oc=5",
+        "source": "Time Magazine",
+        "published_at": "2026-12-22T19:07:06+00:00",
+        "summary": "What to Know About the MERS Cases Reported in China Time Magazine"
+      }
+    ],
+    "related_queries": [
+      "What to Know About the Mysterious New Coronavirus Cases in China",
+      "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus"
+    ],
+    "map_focus": {
+      "label": "France",
+      "lat": 46.2276,
+      "lng": 2.2137,
+      "zoom": 5
+    },
+    "seo": {
+      "title": "mers Live Trend Tracker | HantaUpdates",
+      "description": "mers is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without provi",
+      "canonical": "https://hantamap.online/trend/mers",
+      "keywords": [
+        "mers",
+        "mers tracker",
+        "mers updates",
+        "mers live updates",
+        "mers outbreak",
+        "mers symptoms",
+        "mers public health",
+        "mers source links"
+      ]
+    },
+    "first_seen_at": "2026-12-21T14:08:00+00:00",
     "views_hint": 0
   },
   {
