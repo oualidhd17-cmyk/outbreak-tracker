@@ -4102,6 +4102,79 @@
     "views_hint": 0
   },
   {
+    "id": "8a562b8410c6c6cb76",
+    "slug": "contaminaci-n",
+    "keyword": "contaminación",
+    "title": "contaminación trend tracker",
+    "description": "contaminación is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Noticias Ambientales.",
+    "category": "public-health",
+    "geo": "MX",
+    "search_volume": "200+",
+    "traffic_label": "200+",
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "updated_at": "2026-12-29T14:29:21+00:00",
+    "score": 200,
+    "source_url": "https://trends.google.com/trending/rss?geo=MX",
+    "sources": [
+      {
+        "title": "Alert on light pollution: how it affects stargazing, health, and biodiversity",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnpFTU5XX1RwQUx4MlJ5RmRtdDFEWEhfeWJlcVV3M09QN3p0T1FJT0JjcVdMVkMzT2FDMGdHdm5vbEY1S2JIakFrakUtX2ZzS1c0bVFvSXczaDZFNS1malR4elFHYkRxUjAwcEZkM3Y5NzZfZ0lWMFZXcWFPY1dMTS01QjI3dEZOcDhBdFFSbU5tcDN2TkVSU21PbGdid1pUTG90LVlCVlhTeFVuOHVOdUwxdHdNZ9IBuwFBVV95cUxQUEZPT3ppbEJqMi03Zm5sX1VKMjVlbDNMVnZ5Z0oyREV1RzFHbHlZXzhjNGNOZnVoUnh1bEZHY2FrN1dLbDdCYnVUX0VYUEFHYURxLTBSQlNyZGFZMVVjV2V5SGxDMnJSTUJabkhkZkRyWWhrMlJMWXVMYVNITU9YMWo1WFdHcUw0STlRVmlVZU5kbWpvUmZJZXBDbnc4STVqWlVzQUk2Rmw2WGI4X2xMdjBXUWZON2hGajlR?oc=5",
+        "source": "Noticias Ambientales",
+        "published_at": "2026-12-28T10:05:56+00:00",
+        "summary": "Alert on light pollution: how it affects stargazing, health, and biodiversity Noticias Ambientales"
+      },
+      {
+        "title": "A study links air pollution to an increased risk of suicide or suicidal thoughts",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUFBV2tLOGNGZmJuNWRkWFRlNEFEb3p4eXhMUFdwTk5BQUJPSndSU2tQYmRaSDlrbmZXZGt4eU5xS2xZQmpUd1Flb1FPaUpyaHpmSkg1T2EzNlZfSkx5YjIyTkhUN0ZEODJJV3dBVnh3eHl2aFZxakpRNnlIQ3lhT3E5YVRFakJJV1B5QW9Ca3BGQ0RDeUcyNjAwR2VNOW81ZlVWTw?oc=5",
+        "source": "Science Media Centre España",
+        "published_at": "2026-09-16T07:00:00+00:00",
+        "summary": "A study links air pollution to an increased risk of suicide or suicidal thoughts Science Media Centre España"
+      },
+      {
+        "title": "Pollution in Brazil: the number of beaches unsuitable for swimming increases and health alert rises",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZVBveFBMck9aeU1zLW9aNVBuV2d6akh5Z19ubUFhT05FR0JzZENNOFNtb2NPUENCVmFaWnI0dHJXWng0UENqZHlVNTlFTU9meUFMLXlCRFJua0VTTC1XeW0wQ3U1Ty1zSTVOVV92ajJpeGhJdmlYVk9YbndiWWtMRnFtOEhwR0VNRUllbExNV0MyMXpCMFU3STBYMnNZODJRek1lVmZ5SWRqUmw2QUx4dEdlNTdwYnVCNEV5UVRMb1JWbEU3RkM4LTQ3VURLY05LQzYzV2sxa0dSbDRoT2ln0gHkAUFVX3lxTE1Gd0hFaTgzdkw1U2p4Nm02bVhzaXBtbmt3eUF6LWV0MHFqc3lxU05NSVUzLXhpUWRBSWgwbklGaGpwOE4zZWFmSlZib0VCX28yam9DcVNaLUVBU3c2OGJPZEttXzljVE9KT2dNS0lmNEloOGF5N3ZHZUhEekJGRDJGdmJxcVZGME0wWmZNN0FOdnMwT21scTRYWEpJdU1YQmZReE10RDRudGFGNncwZ2ctSHBTek5PU3BTUGc3allkMnNxQnY3bk1vRmVEWmRPOXNBMDlUOERIekg1UlpRZ1R5NG93Ng?oc=5",
+        "source": "Noticias Ambientales",
+        "published_at": "2026-12-25T01:05:31+00:00",
+        "summary": "Pollution in Brazil: the number of beaches unsuitable for swimming increases and health alert rises Noticias Ambientales"
+      },
+      {
+        "title": "Mapocho River Contamination Crisis: 26 Days of Lies and Neglect by an Unscientific Government",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXExRzBaZTJfZGlwSUs3dUFtOUtCODh3QXVPcERVWU1uZDhVLTVpc3JXVGp6UHRMemtIR0hqUVY3cnNpMFlNbmpKWFFnR093cGZ4a1RzeFl5MnJBNWFycDF5Wk1pSWVweFItOFFFcnk3eEN0TWdDaFhBSGhPb2hZRkJmVFdyd00ydFpRcW5OLTUtVEJnMFI5aHg5c3VwV1U3X3hSUFBuTDdvVlRrUVJJSFFya2FmRFc4aEEyR2JSenZ6eFo2cnJGU0k4YXpOMWpYQjB3dg?oc=5",
+        "source": "elciudadano.com",
+        "published_at": "2026-12-21T12:31:17+00:00",
+        "summary": "Mapocho River Contamination Crisis: 26 Days of Lies and Neglect by an Unscientific Government elciudadano.com"
+      }
+    ],
+    "related_queries": [
+      "Evaluarán efectos de la contaminación en la salud",
+      "Evaluarán efectos de contaminación",
+      "Contaminación Atmosférica: ¿Qué es y Qué Enfermedades Puede Provocar?"
+    ],
+    "map_focus": {
+      "label": "Brazil",
+      "lat": -14.235,
+      "lng": -51.9253,
+      "zoom": 4
+    },
+    "seo": {
+      "title": "contaminación Live Trend Tracker | HantaUpdates",
+      "description": "contaminación is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links with",
+      "canonical": "https://hantamap.online/trend/contaminaci-n",
+      "keywords": [
+        "contaminación",
+        "contaminación tracker",
+        "contaminación updates",
+        "contaminación live updates",
+        "contaminación outbreak",
+        "contaminación symptoms",
+        "contaminación public health",
+        "contaminación source links"
+      ]
+    },
+    "first_seen_at": "2026-12-29T14:29:21+00:00",
+    "views_hint": 0
+  },
+  {
     "id": "13d172a3867870373d",
     "slug": "mers",
     "keyword": "mers",
@@ -8585,79 +8658,6 @@
       ]
     },
     "first_seen_at": "2026-08-07T15:52:40+00:00",
-    "views_hint": 0
-  },
-  {
-    "id": "7e0d42190ffd14cf3b",
-    "slug": "ajax-vs-psv",
-    "keyword": "ajax vs psv",
-    "title": "ajax vs psv trend tracker",
-    "description": "ajax vs psv is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links without providing medical advice. Latest visible source: Goal.com.",
-    "category": "public-health",
-    "geo": "MX",
-    "search_volume": "100+",
-    "traffic_label": "100+",
-    "published_at": "2026-09-05T02:20:00+00:00",
-    "updated_at": "2026-09-05T02:43:49+00:00",
-    "score": 100,
-    "source_url": "https://trends.google.com/trending/rss?geo=MX",
-    "sources": [
-      {
-        "title": "Watch Ajax vs PSV Eindhoven Eredivisie soccer game LIVE: Online streams, TV channel, early teams news, start time",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjVodE5VSzc0LWl2a0JxbW1lTUNFQmpwZ1Z6OXEzMzlTaEhjbzlOV2tkTE5ZUHNGOUkxamlfQjZsSE1NS3l1QXAzaUlhUnNWcnZWNlNKU0tOYkRRZnpCdU0tdFZFQUdWM3dQbVJ1T0ZodWJLZ0JmcVVScTdJVFBKMGpfbVBWRnBqTVFER1FNU0haLXhIS0VEd29uMG8wRjhtcndGazVxMnpZV3FB?oc=5",
-        "source": "Goal.com",
-        "published_at": "2026-09-04T18:14:49+00:00",
-        "summary": "Watch Ajax vs PSV Eindhoven Eredivisie soccer game LIVE: Online streams, TV channel, early teams news, start time Goal.com"
-      },
-      {
-        "title": "Watch En Español-Ajax vs. PSV",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzhWNTZpSTFJcmlUaTNlYllPdnJSYWNCZGJ5dlVUcXhkRTRhbUdpYTVMRWxmWE1uaTRKR1E4M2hVUDFNREZuekNTNlVIcGJNbkNNanVPR3VRR2ZrT3lpcTZ2TVRLNTRLc1J6VEZ6UDlTSGpibkp6S3VmU2l0UVVnYTY5dGkzRWNQazBj?oc=5",
-        "source": "Disney Plus",
-        "published_at": "2026-09-05T00:51:28+00:00",
-        "summary": "Watch En Español-Ajax vs. PSV Disney Plus"
-      },
-      {
-        "title": "Ajax Vs PSV Eindhoven Predictions & Preview 31/03/2019 - Football Predictions Hantavirus Pandemia (rgpgDHyfoI)",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0d2hqTmVwaHE1bXdXekRkaDFrR1RYTEd0LTg1RmZFRzJpLVpzeUp1bm05QmVvLW5hcnRRd1dlNEZ0bTZvSmd5aEFHN1YzNExaSHRubzhwVGpCMHZuYVlQWA?oc=5",
-        "source": "Mshale",
-        "published_at": "2026-09-04T16:05:51+00:00",
-        "summary": "Ajax Vs PSV Eindhoven Predictions & Preview 31/03/2019 - Football Predictions Hantavirus Pandemia (rgpgDHyfoI) Mshale"
-      },
-      {
-        "title": "Ajax vs PSV: Dutch Eredivisie stats & head-to-head",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42MTBkYU5uWkhLclY3aWMwN3ZVTGhuSVRxMG5tOFFhT1QwU0dvd1o1cWRURmpRakI2Q1M4NWdLNDd5d0loalJOalk2RmZ6Rks1Q0dPTUR4WG1JUHMyRm1BemRXM0lxUQ?oc=5",
-        "source": "BBC",
-        "published_at": "2026-09-04T04:53:11+00:00",
-        "summary": "Ajax vs PSV: Dutch Eredivisie stats & head-to-head BBC"
-      }
-    ],
-    "related_queries": [
-      "Preview: Ajax vs. PSV Eindhoven - prediction, team news, lineups",
-      "Probable PSV line-up: Bosz surprise with choice in attack",
-      "Ajax Amsterdam - PSV Eindhoven prediction & tips 05.09.2026"
-    ],
-    "map_focus": {
-      "label": "Global",
-      "lat": 20.0,
-      "lng": 0.0,
-      "zoom": 2
-    },
-    "seo": {
-      "title": "ajax vs psv Live Trend Tracker | HantaUpdates",
-      "description": "ajax vs psv is currently appearing in public-health related search and news signals. This page summarizes context, related updates, and source links withou",
-      "canonical": "https://hantamap.online/trend/ajax-vs-psv",
-      "keywords": [
-        "ajax vs psv",
-        "ajax vs psv tracker",
-        "ajax vs psv updates",
-        "ajax vs psv live updates",
-        "ajax vs psv outbreak",
-        "ajax vs psv symptoms",
-        "ajax vs psv public health",
-        "ajax vs psv source links"
-      ]
-    },
-    "first_seen_at": "2026-09-05T02:43:49+00:00",
     "views_hint": 0
   }
 ]
